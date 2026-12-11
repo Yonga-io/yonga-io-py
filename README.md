@@ -216,6 +216,6 @@ uv run ruff check .
 uv run pyright
 ```
 
-`fixtures/` is a copy of the recorded API responses in yonga-js. Update it with `./scripts/sync-fixtures.sh`. The parity checklist lives in [yonga-js/PARITY.md](https://github.com/kozmozio/yonga-js/blob/main/PARITY.md).
+`fixtures/` is a copy of the recorded API responses in yonga-js. Update it with `./scripts/sync-fixtures.sh`. The parity checklist lives in [yonga-js/PARITY.md](https://github.com/kozmozio/yonga-js/blob/master/PARITY.md).
 
 Supported API version: 1.1.x (`yonga.status()` reports it).

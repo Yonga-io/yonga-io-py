@@ -29,7 +29,7 @@ classifiers = [
 Homepage = "https://github.com/kozmozio/yonga-py"
 Documentation = "https://yonga.io/docs/"
 Issues = "https://github.com/kozmozio/yonga-py/issues"
-Changelog = "https://github.com/kozmozio/yonga-py/blob/main/CHANGELOG.md"
+Changelog = "https://github.com/kozmozio/yonga-py/blob/master/CHANGELOG.md"
 
 [build-system]
 requires = ["hatchling>=1.26"]
