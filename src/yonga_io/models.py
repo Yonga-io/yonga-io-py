@@ -2,7 +2,7 @@
 
 Written by hand against the recorded responses in ``fixtures/``. Values keep the
 API's own types: station coordinates are strings and booleans are the strings
-``"true"`` / ``"false"``. Use the helpers in :mod:`yonga.normalize` to convert them.
+``"true"`` / ``"false"``. Use the helpers in :mod:`yonga_io.normalize` to convert them.
 
 Every model allows extra fields, so a field the API adds later is kept
 (``model.model_extra``) instead of being dropped.

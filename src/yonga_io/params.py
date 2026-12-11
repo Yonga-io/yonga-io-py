@@ -51,7 +51,7 @@ class GroupByParams(StationFilters, total=False):
 class NetworkListParams(PageParams, total=False):
     search_term: str
     network: str
-    network_status: Literal["active", "inactive"]
+    network_status: Literal["active", "inactive", "all"]
     type: str
     hasPrices: bool
 

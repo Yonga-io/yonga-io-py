@@ -5,7 +5,7 @@
 #   ./scripts/sync-fixtures.sh --check  fail if fixtures/ differs from yonga-js
 #
 # Source: $YONGA_JS_DIR, else ../yonga-io-js, else a shallow clone of
-# github.com/kozmozio/yonga-io-js.
+# github.com/Yonga-io/yonga-io-js.
 set -eu
 
 cd "$(dirname "$0")/.."
@@ -14,7 +14,7 @@ TMP=""
 if [ ! -d "$SRC/fixtures" ]; then
   TMP="$(mktemp -d)"
   trap 'rm -rf "$TMP"' EXIT
-  git clone --quiet --depth 1 https://github.com/kozmozio/yonga-io-js.git "$TMP/yonga-io-js"
+  git clone --quiet --depth 1 https://github.com/Yonga-io/yonga-io-js.git "$TMP/yonga-io-js"
   SRC="$TMP/yonga-io-js"
 fi
 

@@ -3,8 +3,8 @@ from __future__ import annotations
 import pytest
 
 from tests.conftest import Seq
-from yonga import AsyncYonga, Yonga, YongaConfigError
-from yonga.models import RateLimit
+from yonga_io import AsyncYonga, Yonga, YongaConfigError, YongaError, YongaResponseError
+from yonga_io.models import RateLimit
 
 
 def test_missing_token_fails_at_first_request_with_links(seq: Seq) -> None:
@@ -101,3 +101,17 @@ async def test_async_missing_token(seq: Seq) -> None:
     seq()
     with pytest.raises(YongaConfigError):
         await AsyncYonga().stations.list()
+
+
+def test_timeout_of_zero_means_the_default(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setenv("YONGA_TIMEOUT_MS", "0")
+    assert Yonga(token="t").timeout_ms == 15_000
+    assert Yonga(token="t", timeout_ms=0).timeout_ms == 15_000
+
+
+def test_unparseable_response_raises_yonga_response_error(seq: Seq) -> None:
+    seq({"status": 200, "headers": {"content-type": "application/json"}, "body": {"data": {"id": "notint"}}})
+    with pytest.raises(YongaResponseError) as info:
+        Yonga(token="t", max_retries=0).stations.get("x")
+    assert isinstance(info.value, YongaError)
+    assert info.value.body == {"id": "notint"}

@@ -1,8 +1,9 @@
 """The async client: three cities in parallel."""
 
 import asyncio
+import sys
 
-from yonga import AsyncYonga
+from yonga_io import AsyncYonga, YongaAuthError, YongaConfigError
 
 
 async def main() -> None:
@@ -13,4 +14,8 @@ async def main() -> None:
             print(res.data.name, res.data.total_stations, "stations")
 
 
-asyncio.run(main())
+if __name__ == "__main__":
+    try:
+        asyncio.run(main())
+    except (YongaConfigError, YongaAuthError) as err:
+        sys.exit(str(err))  # a missing or refused token: one line instead of a traceback

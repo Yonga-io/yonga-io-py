@@ -5,8 +5,8 @@ from typing import Any
 import pytest
 
 from tests.conftest import fixture
-from yonga import parse_rate_limit, speed_bucket, to_bool, to_coordinates
-from yonga.models import RateLimit, StationSummary
+from yonga_io import parse_rate_limit, speed_bucket, to_bool, to_coordinates
+from yonga_io.models import RateLimit, StationSummary
 
 
 def test_coordinates_from_station_strings() -> None:

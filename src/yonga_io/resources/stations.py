@@ -67,7 +67,7 @@ class Stations:
         *,
         latitude: float,
         longitude: float,
-        fields: Literal["summary"] = "summary",
+        fields: Literal["summary"] | None = "summary",
         **params: Unpack[NearbyParams],
     ) -> Page[StationSummary]: ...
     @overload
@@ -79,12 +79,18 @@ class Stations:
         self, *, latitude: float, longitude: float, fields: str, **params: Unpack[NearbyParams]
     ) -> Page[StationSparse]: ...
     def nearby(
-        self, *, latitude: float, longitude: float, fields: str = "summary", **params: Unpack[NearbyParams]
+        self,
+        *,
+        latitude: float,
+        longitude: float,
+        fields: str | None = "summary",
+        **params: Unpack[NearbyParams],
     ) -> Page[Any]:
         """Stations near a point, nearest first, with ``distance`` in km.
 
         Unlike ``list()``, rows default to ``fields="summary"``. ``radius`` is in km (default 10, max 200).
         """
+        fields = fields or "summary"
         query = {**params, "latitude": latitude, "longitude": longitude, "fields": fields}
         return self._client._page(_PATH, query, station_model(fields))
 
@@ -167,7 +173,7 @@ class AsyncStations:
         *,
         latitude: float,
         longitude: float,
-        fields: Literal["summary"] = "summary",
+        fields: Literal["summary"] | None = "summary",
         **params: Unpack[NearbyParams],
     ) -> AsyncPage[StationSummary]: ...
     @overload
@@ -179,9 +185,15 @@ class AsyncStations:
         self, *, latitude: float, longitude: float, fields: str, **params: Unpack[NearbyParams]
     ) -> AsyncPage[StationSparse]: ...
     async def nearby(
-        self, *, latitude: float, longitude: float, fields: str = "summary", **params: Unpack[NearbyParams]
+        self,
+        *,
+        latitude: float,
+        longitude: float,
+        fields: str | None = "summary",
+        **params: Unpack[NearbyParams],
     ) -> AsyncPage[Any]:
         """Stations near a point, nearest first. Rows default to ``fields="summary"``."""
+        fields = fields or "summary"
         query = {**params, "latitude": latitude, "longitude": longitude, "fields": fields}
         return await self._client._page(_PATH, query, station_model(fields))
 

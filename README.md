@@ -14,18 +14,20 @@ Typed Python client for the [Yonga.io](https://yonga.io) REST API: Turkey's 16,0
 pip install yonga-py
 ```
 
-The package installs as `yonga-py` and imports as `yonga`.
+The package installs as `yonga-py` and imports as `yonga_io`. (PyPI `yonga` is an unrelated project with its own `yonga` module, so this one uses a different name. `import yonga_io as yonga` gives you the shorter name.)
 
 ## 2. Get a token
 
 1. Create a free account at [dash.yonga.io/register](https://dash.yonga.io/register?utm_source=github&utm_medium=oss&utm_campaign=yonga-io-py) and confirm your email.
-2. Sign in at [dash.yonga.io](https://dash.yonga.io). On the home page, under **API tokens**, create a token.
+2. Sign in at [dash.yonga.io](https://dash.yonga.io). On the home page, under **API Anahtarlarım** (your API keys, [dash.yonga.io/#api-anahtarlari](https://dash.yonga.io/#api-anahtarlari)), create a token.
 3. `export YONGA_API_TOKEN="your-token"`
+
+The same token works for the REST API and the [Yonga MCP server](https://github.com/Yonga-io/yonga-io-mcp-quickstart).
 
 ## 3. Quick start
 
 ```python
-from yonga import Yonga
+from yonga_io import Yonga
 
 yonga = Yonga()  # reads YONGA_API_TOKEN
 page = yonga.stations.nearby(latitude=41.0082, longitude=28.9784, radius=3, socket_type="DC")
@@ -36,7 +38,7 @@ for s in page.data:
 Async:
 
 ```python
-from yonga import AsyncYonga
+from yonga_io import AsyncYonga
 
 async with AsyncYonga() as yonga:
     page = await yonga.stations.nearby(latitude=41.0082, longitude=28.9784, radius=3)
@@ -141,11 +143,12 @@ Every error extends `YongaError`. API errors extend `YongaAPIError` and carry `s
 | `YongaQuotaExceededError` | 429 monthly quota spent; `resets_at`, `quota`, `used` |
 | `YongaServerError` | 5xx |
 | `YongaConnectionError`, `YongaTimeoutError` | No response, or slower than `timeout_ms` |
+| `YongaResponseError` | The API answered with a shape this client can't parse; `body` holds the raw data |
 
 Rate limits (429 `TooManyRequestsError`, and the edge limit in front of the API), 5xx and network errors are retried up to `max_retries` times. A 429 waits for `Retry-After`; everything else backs off exponentially. A spent quota is never retried, and neither is a `Retry-After` longer than a minute.
 
 ```python
-from yonga import YongaNotFoundError, YongaQuotaExceededError
+from yonga_io import YongaNotFoundError, YongaQuotaExceededError
 
 try:
     yonga.networks.get("neva")
@@ -161,13 +164,15 @@ except YongaQuotaExceededError as err:
 Yonga(
     "…",  # token; default: YONGA_API_TOKEN
     base_url="https://dash.yonga.io/api",  # default: YONGA_API_BASE_URL
-    timeout_ms=15_000,  # default: YONGA_TIMEOUT_MS
+    timeout_ms=15_000,  # default: YONGA_TIMEOUT_MS; 0 means the default
     max_retries=2,  # default: YONGA_MAX_RETRIES
     http_client=httpx.Client(proxy="…"),  # your own httpx client
     headers={"X-Request-Id": "…"},
     debug=True,  # one line per request to stderr; never logs the token
 )
 ```
+
+Debug lines include the full query string, so in a bot or app they contain your users' coordinates. Keep `debug` off in production, or pass a function that drops them.
 
 Use `with Yonga() as yonga:` (or `async with AsyncYonga()`) to close the connection pool when you're done.
 
@@ -181,7 +186,7 @@ Responses keep the API's own values, so what you read matches the [API docs](htt
 Helpers convert them where you need to:
 
 ```python
-from yonga import speed_bucket, to_bool, to_coordinates
+from yonga_io import speed_bucket, to_bool, to_coordinates
 
 to_coordinates(station)  # Coordinates(latitude=41.036194, longitude=28.986278) or None
 to_bool(station.is_green_station)  # True / False / None
@@ -189,7 +194,7 @@ speed_bucket(socket.power_kw)  # "ultra_fast" | "very_fast" | "fast" | "slow" | 
 # ultra_fast ≥ 200 kW, very_fast 100–199, fast 23–99, slow 3–22
 ```
 
-Models are in `yonga.models` (`StationSummary`, `StationFull`, `Socket`, `Network`, `CityDetail`, …). They keep fields the API adds later in `model.model_extra`, and `model.model_dump()` gives you a plain dict, for example for a pandas DataFrame (see [examples/to_dataframe.py](examples/to_dataframe.py)).
+Models are in `yonga_io.models` (`StationSummary`, `StationFull`, `Socket`, `Network`, `CityDetail`, …). They keep fields the API adds later in `model.model_extra`, and `model.model_dump()` gives you a plain dict, for example for a pandas DataFrame (see [examples/to_dataframe.py](examples/to_dataframe.py)).
 
 A socket's `status` is the registry state, not live availability. Data comes from the EPDK registry and is updated daily.
 
@@ -201,9 +206,9 @@ Quota and rate limits are per account and shared by every token, the REST API an
 
 ## 10. Using an AI assistant instead
 
-To ask questions in Claude, Cursor or VS Code rather than write code, connect the Yonga MCP server: [yonga-io-mcp-quickstart](https://github.com/kozmozio/yonga-io-mcp-quickstart).
+To ask questions in Claude, Cursor or VS Code rather than write code, connect the Yonga MCP server: [yonga-io-mcp-quickstart](https://github.com/Yonga-io/yonga-io-mcp-quickstart).
 
-The JavaScript/TypeScript client with the same methods: [yonga-io-js](https://github.com/kozmozio/yonga-io-js).
+The JavaScript/TypeScript client with the same methods: [yonga-io-js](https://github.com/Yonga-io/yonga-io-js).
 
 ## 11. License and contributing
 
@@ -216,6 +221,6 @@ uv run ruff check .
 uv run pyright
 ```
 
-`fixtures/` is a copy of the recorded API responses in yonga-js. Update it with `./scripts/sync-fixtures.sh`. The parity checklist lives in [yonga-io-js/PARITY.md](https://github.com/kozmozio/yonga-io-js/blob/master/PARITY.md).
+`fixtures/` is a copy of the recorded API responses in yonga-js. Update it with `./scripts/sync-fixtures.sh`. The parity checklist lives in [yonga-io-js/PARITY.md](https://github.com/Yonga-io/yonga-io-js/blob/master/PARITY.md).
 
 Supported API version: 1.1.x (`yonga.status()` reports it).

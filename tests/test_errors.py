@@ -4,7 +4,7 @@ import httpx
 import pytest
 
 from tests.conftest import Seq, fixture
-from yonga import (
+from yonga_io import (
     AsyncYonga,
     Yonga,
     YongaAPIError,

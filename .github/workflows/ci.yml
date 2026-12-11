@@ -27,7 +27,7 @@ jobs:
       - run: uv build
 
   fixtures:
-    # yonga-js is private until launch, so this check runs only once the repos are public.
+    # Clones the public Yonga-io/yonga-io-js repo; skipped while this repo is private.
     if: ${{ !github.event.repository.private }}
     runs-on: ubuntu-latest
     steps:

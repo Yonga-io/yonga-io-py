@@ -9,7 +9,7 @@ import httpx
 import pytest
 import respx
 
-import yonga.client
+import yonga_io.client
 
 FIXTURES = Path(__file__).resolve().parent.parent / "fixtures"
 BASE = "https://dash.yonga.io/api"
@@ -67,8 +67,8 @@ def sleeps(monkeypatch: pytest.MonkeyPatch) -> list[float]:
     async def fake_async(seconds: float) -> None:
         waits.append(seconds)
 
-    monkeypatch.setattr(yonga.client, "_sleep", waits.append)
-    monkeypatch.setattr(yonga.client, "_async_sleep", fake_async)
+    monkeypatch.setattr(yonga_io.client, "_sleep", waits.append)
+    monkeypatch.setattr(yonga_io.client, "_async_sleep", fake_async)
     return waits
 
 

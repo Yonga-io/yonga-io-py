@@ -6,8 +6,8 @@ from typing import Any
 import pytest
 
 from tests.conftest import Seq, fixture
-from yonga import AsyncYonga, Yonga, YongaNotFoundError
-from yonga.models import StationFull, StationSparse, StationSummary
+from yonga_io import AsyncYonga, Yonga, YongaNotFoundError
+from yonga_io.models import StationFull, StationSparse, StationSummary
 
 
 def client() -> Yonga:
@@ -79,6 +79,16 @@ class TestStations:
         station_id = fixture("stations/search-epdk")["body"]["data"][0]["id"]
         assert seq.calls[1].url.path == f"/api/charging-stations/{station_id}"
         assert res.data.station_epdk_id == "ŞRJ/18971"
+
+    def test_get_by_epdk_id_matches_case_insensitively(self, seq: Seq) -> None:
+        seq("stations/search-epdk", "stations/get")
+        res = client().stations.get("şrj/18971")
+        assert res.data.station_epdk_id == "ŞRJ/18971"
+
+    def test_nearby_keeps_summary_when_fields_is_none(self, seq: Seq) -> None:
+        seq("stations/nearby")
+        client().stations.nearby(latitude=1, longitude=2, fields=None)
+        assert seq.query(0)["fields"] == "summary"
 
     def test_get_epdk_not_found(self, seq: Seq) -> None:
         seq("stations/search-epdk")

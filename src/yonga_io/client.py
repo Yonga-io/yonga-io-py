@@ -13,7 +13,7 @@ from functools import cache
 from typing import Any, TypeVar
 
 import httpx
-from pydantic import TypeAdapter
+from pydantic import TypeAdapter, ValidationError
 
 from ._version import __version__
 from .errors import (
@@ -22,6 +22,7 @@ from .errors import (
     YongaConnectionError,
     YongaError,
     YongaRateLimitError,
+    YongaResponseError,
     YongaServerError,
     YongaTimeoutError,
     error_from_response,
@@ -54,7 +55,14 @@ def _adapter(tp: Any) -> TypeAdapter[Any]:
 
 
 def _validate(tp: Any, data: Any) -> Any:
-    return _adapter(tp).validate_python(data)
+    try:
+        return _adapter(tp).validate_python(data)
+    except ValidationError as err:
+        raise YongaResponseError(
+            f"The API returned a response this client can't parse: {err.error_count()} problem(s), "
+            f"first: {err.errors()[0]['msg'] if err.errors() else 'unknown'}",
+            body=data,
+        ) from err
 
 
 def _env_int(name: str) -> int | None:
@@ -135,9 +143,8 @@ def _config(
     return _Config(
         token=token if token is not None else env_token,
         base_url=(base_url or os.environ.get("YONGA_API_BASE_URL") or DEFAULT_BASE_URL).rstrip("/"),
-        timeout_ms=timeout_ms
-        if timeout_ms is not None
-        else (_env_int("YONGA_TIMEOUT_MS") or DEFAULT_TIMEOUT_MS),
+        # 0 would time out every request, so 0 means "use the default", as in yonga-js.
+        timeout_ms=timeout_ms or _env_int("YONGA_TIMEOUT_MS") or DEFAULT_TIMEOUT_MS,
         max_retries=max_retries
         if max_retries is not None
         else (env_retries if env_retries is not None else DEFAULT_MAX_RETRIES),
@@ -253,7 +260,7 @@ class Yonga(_Base):
 
     def status(self) -> Status:
         """``GET /status``: public health check. Needs no token and does not count against the quota."""
-        return Status.model_validate(self.request("/status", auth=False).data)
+        return _validate(Status, self.request("/status", auth=False).data)
 
     def request(self, path: str, query: Query | None = None, *, auth: bool = True) -> Response[Any]:
         """Sends a GET request and returns the parsed envelope with raw ``data``.
@@ -345,7 +352,7 @@ class AsyncYonga(_Base):
 
     async def status(self) -> Status:
         """``GET /status``: public health check. Needs no token and does not count against the quota."""
-        return Status.model_validate((await self.request("/status", auth=False)).data)
+        return _validate(Status, (await self.request("/status", auth=False)).data)
 
     async def request(self, path: str, query: Query | None = None, *, auth: bool = True) -> Response[Any]:
         """Sends a GET request and returns the parsed envelope with raw ``data``."""

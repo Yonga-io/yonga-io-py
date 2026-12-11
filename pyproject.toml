@@ -25,21 +25,26 @@ classifiers = [
   "Typing :: Typed",
 ]
 
+[project.optional-dependencies]
+# Only for examples/to_dataframe.py.
+pandas = ["pandas>=2"]
+
 [project.urls]
-Homepage = "https://github.com/kozmozio/yonga-io-py"
+Homepage = "https://github.com/Yonga-io/yonga-io-py"
+Repository = "https://github.com/Yonga-io/yonga-io-py"
 Documentation = "https://yonga.io/docs/"
-Issues = "https://github.com/kozmozio/yonga-io-py/issues"
-Changelog = "https://github.com/kozmozio/yonga-io-py/blob/master/CHANGELOG.md"
+Issues = "https://github.com/Yonga-io/yonga-io-py/issues"
+Changelog = "https://github.com/Yonga-io/yonga-io-py/blob/master/CHANGELOG.md"
 
 [build-system]
 requires = ["hatchling>=1.26"]
 build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/yonga"]
+packages = ["src/yonga_io"]
 
 [tool.hatch.build.targets.sdist]
-include = ["src/yonga", "README.md", "LICENSE", "CHANGELOG.md"]
+include = ["/src/yonga_io", "/README.md", "/LICENSE", "/CHANGELOG.md"]
 
 [dependency-groups]
 dev = [
@@ -65,7 +70,9 @@ select = ["E", "F", "W", "I", "UP", "B", "SIM", "RUF"]
 ignore = ["RUF001", "RUF002", "RUF003"]
 
 [tool.pyright]
-include = ["src", "tests"]
+include = ["src", "tests", "examples"]
+# Needs pandas (pip install "yonga-py[pandas]"), which the dev environment does not install.
+exclude = ["examples/to_dataframe.py"]
 pythonVersion = "3.10"
 typeCheckingMode = "strict"
 # Resources call the client's _get/_page helpers on purpose.

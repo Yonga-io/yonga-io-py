@@ -115,6 +115,18 @@ class YongaServerError(YongaAPIError):
     """5xx: the API failed. Retried up to ``max_retries`` before this is raised."""
 
 
+class YongaResponseError(YongaError):
+    """The API answered, but with a shape this client can't parse (for example after an API change).
+
+    ``body`` holds the raw ``data`` that failed validation. yonga-js has no equivalent: it does not
+    validate responses at runtime.
+    """
+
+    def __init__(self, message: str, *, body: Any = None) -> None:
+        super().__init__(message)
+        self.body = body
+
+
 def missing_token_message(register_url: str = REGISTER_URL) -> str:
     return (
         f"No Yonga API token. Create a free account at {register_url} and set YONGA_API_TOKEN "
