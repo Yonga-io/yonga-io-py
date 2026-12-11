@@ -1,0 +1,51 @@
+{
+  "recorded": true,
+  "request": {
+    "method": "GET",
+    "path": "/charging-networks/zes",
+    "query": {},
+    "auth": true
+  },
+  "status": 200,
+  "headers": {
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "988",
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "id": 179,
+      "name": "zes",
+      "slug": "zes",
+      "company_name": "ZES DİJİTAL TİCARET ANONİM ŞİRKETİ",
+      "description": "ZES (Zorlu Energy Solutions); ülke geneline yayılmış DC/AC istasyon ağı ve kapsamlı mobil uygulama ile hizmet verir.",
+      "type": "public",
+      "network_status": "active",
+      "phone": "+90 850 339 9937",
+      "email": null,
+      "logo_url": "https://zorlu-zes.b-cdn.net/AppSettingsImages/8ecefa21-9875-4607-b4b6-87880cf9f072.png",
+      "linkedin_url": null,
+      "website_url": "https://zes.net",
+      "yonga_url": "https://yonga.io/sarj-aglari/zes",
+      "pricing_url": "https://zes.net/tr/fiyatlandirma",
+      "app_url_ios": "https://apps.apple.com/tr/app/zes-ev-station-network/id1401503272",
+      "app_url_android": "https://play.google.com/store/apps/details?id=com.solidict.zorluenerji&pcampaignid=web_share",
+      "app_url_huawei": null,
+      "address_street": null,
+      "fiyat_ac": "10.99",
+      "fiyat_dc_fast": "12.99",
+      "fiyat_dc_ultra_fast": "16.49",
+      "fiyat_desc": "Fiyatlar lokasyon bazlı değişebilir. Güncel fiyatlar Zes Mobil uygulamasının \"İstasyon Detay › Soket Seçimi › Şarj Başlat Butonu\" üzerinden görüntülenebilir. Şarj ücreti, kullanılan enerji (kWh) ile soket tarifesinin çarpılmasıyla hesaplanır. İşlem bittiğinde şarj cihazının çıkarılması gerekmektedir, aksi takdirde 15 dk sonra 150 TL, 30 dk sonra 300 TL, 45 dk sonra 450 TL, 60 dk sonra 500 TL ilave ücret uygulanacaktır. Mevcut rezervasyonun kullanılmaması veya iptal ... Son güncelleme: 25.10.2026",
+      "error_message": "",
+      "total_stations": 1873,
+      "totalSockets": 5619,
+      "total_sockets": 5619,
+      "total_ac_sockets": 2818,
+      "total_dc_sockets": 2801,
+      "total_power_kw": 619914,
+      "created_at": "2025-09-14T22:11:33.000000Z",
+      "updated_at": "2026-12-07T02:21:52.000000Z",
+      "published_at": "2026-12-07T02:21:52.000000Z"
+    }
+  }
+}

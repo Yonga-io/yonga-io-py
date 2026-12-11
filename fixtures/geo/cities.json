@@ -1,0 +1,105 @@
+{
+  "recorded": true,
+  "request": {
+    "method": "GET",
+    "path": "/cities",
+    "query": {
+      "limit": 3
+    },
+    "auth": true
+  },
+  "status": 200,
+  "headers": {
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "983",
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": [
+      {
+        "id": 1,
+        "tkgm_id": 23,
+        "osm_relation_id": 167216,
+        "plaka_id": "01",
+        "name": "Adana",
+        "slug": "adana",
+        "coordinates": {
+          "lat": 37,
+          "lng": 35.3213333
+        },
+        "bounds": {
+          "northeast": {
+            "lat": 38.4046019,
+            "lng": 36.4095784
+          },
+          "southwest": {
+            "lat": 36.2630414,
+            "lng": 34.7392967
+          }
+        },
+        "polygon": null,
+        "created_at": "2025-12-24T15:13:36.000000Z",
+        "updated_at": "2025-12-24T15:13:36.000000Z"
+      },
+      {
+        "id": 2,
+        "tkgm_id": 24,
+        "osm_relation_id": 223141,
+        "plaka_id": "02",
+        "name": "Adıyaman",
+        "slug": "adiyaman",
+        "coordinates": {
+          "lat": 37.7641667,
+          "lng": 38.2761667
+        },
+        "bounds": {
+          "northeast": {
+            "lat": 38.2077979,
+            "lng": 39.2632665
+          },
+          "southwest": {
+            "lat": 37.4096946,
+            "lng": 37.435966
+          }
+        },
+        "polygon": null,
+        "created_at": "2025-12-24T15:13:36.000000Z",
+        "updated_at": "2025-12-24T15:13:36.000000Z"
+      },
+      {
+        "id": 3,
+        "tkgm_id": 25,
+        "osm_relation_id": 223171,
+        "plaka_id": "03",
+        "name": "Afyonkarahisar",
+        "slug": "afyonkarahisar",
+        "coordinates": {
+          "lat": 38.76376,
+          "lng": 30.54034
+        },
+        "bounds": {
+          "northeast": {
+            "lat": 39.2670225,
+            "lng": 31.7319863
+          },
+          "southwest": {
+            "lat": 37.7774879,
+            "lng": 29.6588901
+          }
+        },
+        "polygon": null,
+        "created_at": "2025-12-24T15:13:36.000000Z",
+        "updated_at": "2025-12-24T15:13:36.000000Z"
+      }
+    ],
+    "meta": {
+      "pagination": {
+        "page": 1,
+        "limit": 3,
+        "total_pages": 27,
+        "total_results": 81
+      },
+      "polygon_detail": null
+    }
+  }
+}

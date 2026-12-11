@@ -1,0 +1,174 @@
+{
+  "recorded": true,
+  "request": {
+    "method": "GET",
+    "path": "/regions",
+    "query": {},
+    "auth": true
+  },
+  "status": 200,
+  "headers": {
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "985",
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": [
+      {
+        "id": 4,
+        "name": "Akdeniz",
+        "slug": "akdeniz",
+        "cities_count": 8,
+        "coordinates": {
+          "lat": 37.196897,
+          "lng": 33.50696465
+        },
+        "bounds": {
+          "northeast": {
+            "lat": 38.5861136,
+            "lng": 37.7518928
+          },
+          "southwest": {
+            "lat": 35.8076804,
+            "lng": 29.2620365
+          }
+        },
+        "cities": null
+      },
+      {
+        "id": 6,
+        "name": "Doğu Anadolu",
+        "slug": "dogu-anadolu",
+        "cities_count": 13,
+        "coordinates": {
+          "lat": 39.2814869,
+          "lng": 41.03923855
+        },
+        "bounds": {
+          "northeast": {
+            "lat": 41.600269,
+            "lng": 44.8176638
+          },
+          "southwest": {
+            "lat": 36.9627048,
+            "lng": 37.2608133
+          }
+        },
+        "cities": null
+      },
+      {
+        "id": 3,
+        "name": "Ege",
+        "slug": "ege",
+        "cities_count": 8,
+        "coordinates": {
+          "lat": 38.01392855,
+          "lng": 28.96058
+        },
+        "bounds": {
+          "northeast": {
+            "lat": 39.8788571,
+            "lng": 31.7319863
+          },
+          "southwest": {
+            "lat": 36.149,
+            "lng": 26.1891737
+          }
+        },
+        "cities": null
+      },
+      {
+        "id": 7,
+        "name": "Güneydoğu Anadolu",
+        "slug": "guneydogu-anadolu",
+        "cities_count": 9,
+        "coordinates": {
+          "lat": 37.683001450000006,
+          "lng": 39.971007650000004
+        },
+        "bounds": {
+          "northeast": {
+            "lat": 38.73331,
+            "lng": 43.4991914
+          },
+          "southwest": {
+            "lat": 36.6326929,
+            "lng": 36.4428239
+          }
+        },
+        "cities": null
+      },
+      {
+        "id": 5,
+        "name": "Karadeniz",
+        "slug": "karadeniz",
+        "cities_count": 19,
+        "coordinates": {
+          "lat": 40.389992649999996,
+          "lng": 36.6386849
+        },
+        "bounds": {
+          "northeast": {
+            "lat": 42.297,
+            "lng": 42.7126062
+          },
+          "southwest": {
+            "lat": 38.4829853,
+            "lng": 30.5647636
+          }
+        },
+        "cities": null
+      },
+      {
+        "id": 1,
+        "name": "Marmara",
+        "slug": "marmara",
+        "cities_count": 11,
+        "coordinates": {
+          "lat": 40.588387350000005,
+          "lng": 28.3168838
+        },
+        "bounds": {
+          "northeast": {
+            "lat": 42.1048008,
+            "lng": 31.0124785
+          },
+          "southwest": {
+            "lat": 39.0719739,
+            "lng": 25.6212891
+          }
+        },
+        "cities": null
+      },
+      {
+        "id": 2,
+        "name": "İç Anadolu",
+        "slug": "ic-anadolu",
+        "cities_count": 13,
+        "coordinates": {
+          "lat": 38.777609549999994,
+          "lng": 34.38036245
+        },
+        "bounds": {
+          "northeast": {
+            "lat": 41.1032982,
+            "lng": 38.7723577
+          },
+          "southwest": {
+            "lat": 36.4519209,
+            "lng": 29.9883672
+          }
+        },
+        "cities": null
+      }
+    ],
+    "meta": {
+      "pagination": {
+        "page": 1,
+        "limit": 25,
+        "total_pages": 1,
+        "total_results": 7
+      }
+    }
+  }
+}

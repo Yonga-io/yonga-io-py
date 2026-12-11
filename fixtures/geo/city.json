@@ -1,0 +1,131 @@
+{
+  "recorded": true,
+  "request": {
+    "method": "GET",
+    "path": "/cities/ankara",
+    "query": {},
+    "auth": true
+  },
+  "status": 200,
+  "headers": {
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "982",
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "id": 7,
+      "name": "Ankara",
+      "slug": "ankara",
+      "tkgm_id": "28",
+      "osm_relation_id": "223422",
+      "plaka_id": "06",
+      "coordinates": {
+        "lat": 39.92077,
+        "lng": 32.85411
+      },
+      "bounds": {
+        "northeast": {
+          "lat": 40.7538892,
+          "lng": 33.8852273
+        },
+        "southwest": {
+          "lat": 38.6618837,
+          "lng": 30.8361038
+        }
+      },
+      "districts": null,
+      "polygon": null,
+      "total_stations": 2182,
+      "total_networks": 113,
+      "total_ac_sockets": 4651,
+      "total_dc_sockets": 2349,
+      "total_power_kw": 460638.57,
+      "top_networks": [
+        {
+          "network": {
+            "id": 178,
+            "name": "VOLTRUN",
+            "slug": "voltrun"
+          },
+          "station_count": 171
+        },
+        {
+          "network": {
+            "id": 41,
+            "name": "EPSIS",
+            "slug": "epsis"
+          },
+          "station_count": 165
+        },
+        {
+          "network": {
+            "id": 145,
+            "name": "ZEPLİN CAR rental",
+            "slug": "zeplin-car-rental"
+          },
+          "station_count": 150
+        },
+        {
+          "network": {
+            "id": 177,
+            "name": "Trugo",
+            "slug": "trugo"
+          },
+          "station_count": 148
+        },
+        {
+          "network": {
+            "id": 179,
+            "name": "zes",
+            "slug": "zes"
+          },
+          "station_count": 123
+        },
+        {
+          "network": {
+            "id": 72,
+            "name": "NEVA ŞARJ",
+            "slug": "neva-sarj"
+          },
+          "station_count": 118
+        },
+        {
+          "network": {
+            "id": 6,
+            "name": "ECOBOX",
+            "slug": "ecobox"
+          },
+          "station_count": 100
+        },
+        {
+          "network": {
+            "id": 166,
+            "name": "Otopriz",
+            "slug": "otopriz"
+          },
+          "station_count": 88
+        },
+        {
+          "network": {
+            "id": 497,
+            "name": "ASTORŞARJ",
+            "slug": "astorsarj"
+          },
+          "station_count": 82
+        },
+        {
+          "network": {
+            "id": 175,
+            "name": "eşarj",
+            "slug": "esarj"
+          },
+          "station_count": 75
+        }
+      ]
+    },
+    "meta": {
+      "polygon_detail": null
+    }
+  }
+}

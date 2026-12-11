@@ -1,0 +1,17 @@
+# Internal product doc, kept out of the public repo
+yonga-io-js-and-py.md
+
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.env
+.env.*
+!.env.example
+.DS_Store

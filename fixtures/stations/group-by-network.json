@@ -1,0 +1,141 @@
+{
+  "recorded": true,
+  "request": {
+    "method": "GET",
+    "path": "/charging-stations",
+    "query": {
+      "city": "bilecik",
+      "group_by": "network"
+    },
+    "auth": true
+  },
+  "status": 200,
+  "headers": {
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "995",
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": [
+      {
+        "network": {
+          "id": 179,
+          "name": "zes",
+          "slug": "zes",
+          "yonga_url": "https://yonga.io/sarj-aglari/zes"
+        },
+        "station_count": 16
+      },
+      {
+        "network": {
+          "id": 497,
+          "name": "ASTORŞARJ",
+          "slug": "astorsarj",
+          "yonga_url": "https://yonga.io/sarj-aglari/astorsarj"
+        },
+        "station_count": 3
+      },
+      {
+        "network": {
+          "id": 167,
+          "name": "wat mobilite",
+          "slug": "wat-mobilite",
+          "yonga_url": "https://yonga.io/sarj-aglari/wat-mobilite"
+        },
+        "station_count": 3
+      },
+      {
+        "network": {
+          "id": 177,
+          "name": "Trugo",
+          "slug": "trugo",
+          "yonga_url": "https://yonga.io/sarj-aglari/trugo"
+        },
+        "station_count": 3
+      },
+      {
+        "network": {
+          "id": 161,
+          "name": "Rst ChargePoint",
+          "slug": "rst-chargepoint",
+          "yonga_url": "https://yonga.io/sarj-aglari/rst-chargepoint"
+        },
+        "station_count": 2
+      },
+      {
+        "network": {
+          "id": 175,
+          "name": "eşarj",
+          "slug": "esarj",
+          "yonga_url": "https://yonga.io/sarj-aglari/esarj"
+        },
+        "station_count": 2
+      },
+      {
+        "network": {
+          "id": 112,
+          "name": "SHELL",
+          "slug": "shell",
+          "yonga_url": "https://yonga.io/sarj-aglari/shell"
+        },
+        "station_count": 2
+      },
+      {
+        "network": {
+          "id": 122,
+          "name": "KÖFTECİ YUSUF",
+          "slug": "kofteci-yusuf",
+          "yonga_url": "https://yonga.io/sarj-aglari/kofteci-yusuf"
+        },
+        "station_count": 2
+      },
+      {
+        "network": {
+          "id": 22,
+          "name": "ROYAL",
+          "slug": "royal",
+          "yonga_url": "https://yonga.io/sarj-aglari/royal"
+        },
+        "station_count": 1
+      },
+      {
+        "network": {
+          "id": 93,
+          "name": "ŞarjMatik",
+          "slug": "sarjmatik",
+          "yonga_url": "https://yonga.io/sarj-aglari/sarjmatik"
+        },
+        "station_count": 1
+      },
+      {
+        "network": {
+          "id": 134,
+          "name": "5 şarj",
+          "slug": "5-sarj",
+          "yonga_url": "https://yonga.io/sarj-aglari/5-sarj"
+        },
+        "station_count": 1
+      },
+      {
+        "network": {
+          "id": 178,
+          "name": "VOLTRUN",
+          "slug": "voltrun",
+          "yonga_url": "https://yonga.io/sarj-aglari/voltrun"
+        },
+        "station_count": 1
+      }
+    ],
+    "meta": {
+      "group_by": "network",
+      "total_groups": 12,
+      "total_results": 37,
+      "filters": {
+        "longitude": null,
+        "latitude": null,
+        "radius": null,
+        "search_term": null
+      }
+    }
+  }
+}

@@ -1,0 +1,691 @@
+{
+  "recorded": true,
+  "request": {
+    "method": "GET",
+    "path": "/charging-stations/map",
+    "query": {
+      "city": "bilecik"
+    },
+    "auth": true
+  },
+  "status": 200,
+  "headers": {
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "991",
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": [
+      {
+        "id": 5134,
+        "slug": "baskoy-petrol",
+        "name": "Başköy Petrol",
+        "latitude": "40.09022900",
+        "longitude": "30.01021100",
+        "network": {
+          "name": "zes",
+          "slug": "zes"
+        },
+        "sockets_summary": {
+          "total": 2,
+          "ultra_fast": 0,
+          "very_fast": 0,
+          "fast": 0,
+          "slow": 2
+        }
+      },
+      {
+        "id": 5133,
+        "slug": "egilmezler-petrol",
+        "name": "Eğilmezler Petrol",
+        "latitude": "40.19791000",
+        "longitude": "29.97488500",
+        "network": {
+          "name": "zes",
+          "slug": "zes"
+        },
+        "sockets_summary": {
+          "total": 2,
+          "ultra_fast": 0,
+          "very_fast": 0,
+          "fast": 0,
+          "slow": 2
+        }
+      },
+      {
+        "id": 5184,
+        "slug": "cingilli-kofte-restoran",
+        "name": "Cıngılli Köfte Restoran",
+        "latitude": "40.00266200",
+        "longitude": "30.00827000",
+        "network": {
+          "name": "zes",
+          "slug": "zes"
+        },
+        "sockets_summary": {
+          "total": 2,
+          "ultra_fast": 0,
+          "very_fast": 0,
+          "fast": 0,
+          "slow": 2
+        }
+      },
+      {
+        "id": 5183,
+        "slug": "tunel-restaurant",
+        "name": "Tünel Restaurant",
+        "latitude": "40.02726300",
+        "longitude": "30.02670600",
+        "network": {
+          "name": "zes",
+          "slug": "zes"
+        },
+        "sockets_summary": {
+          "total": 1,
+          "ultra_fast": 0,
+          "very_fast": 0,
+          "fast": 0,
+          "slow": 1
+        }
+      },
+      {
+        "id": 5173,
+        "slug": "vezirhan",
+        "name": "Vezirhan",
+        "latitude": "40.25093100",
+        "longitude": "30.02249100",
+        "network": {
+          "name": "Rst ChargePoint",
+          "slug": "rst-chargepoint"
+        },
+        "sockets_summary": {
+          "total": 2,
+          "ultra_fast": 0,
+          "very_fast": 2,
+          "fast": 0,
+          "slow": 0
+        }
+      },
+      {
+        "id": 5174,
+        "slug": "poyra",
+        "name": "Poyra",
+        "latitude": "39.86535800",
+        "longitude": "30.20755700",
+        "network": {
+          "name": "Rst ChargePoint",
+          "slug": "rst-chargepoint"
+        },
+        "sockets_summary": {
+          "total": 2,
+          "ultra_fast": 0,
+          "very_fast": 2,
+          "fast": 0,
+          "slow": 0
+        }
+      },
+      {
+        "id": 5180,
+        "slug": "cennet-vadisi",
+        "name": "Cennet Vadisi",
+        "latitude": "40.07167400",
+        "longitude": "30.01713100",
+        "network": {
+          "name": "zes",
+          "slug": "zes"
+        },
+        "sockets_summary": {
+          "total": 1,
+          "ultra_fast": 0,
+          "very_fast": 0,
+          "fast": 0,
+          "slow": 1
+        }
+      },
+      {
+        "id": 5179,
+        "slug": "acar-restaurant",
+        "name": "Acar Restaurant",
+        "latitude": "40.10179900",
+        "longitude": "29.99813200",
+        "network": {
+          "name": "zes",
+          "slug": "zes"
+        },
+        "sockets_summary": {
+          "total": 2,
+          "ultra_fast": 0,
+          "very_fast": 0,
+          "fast": 0,
+          "slow": 2
+        }
+      },
+      {
+        "id": 5204,
+        "slug": "opet-seker-petrol-2",
+        "name": "Opet Şeker Petrol 2",
+        "latitude": "39.89224400",
+        "longitude": "30.08194800",
+        "network": {
+          "name": "wat mobilite",
+          "slug": "wat-mobilite"
+        },
+        "sockets_summary": {
+          "total": 2,
+          "ultra_fast": 0,
+          "very_fast": 2,
+          "fast": 0,
+          "slow": 0
+        }
+      },
+      {
+        "id": 5239,
+        "slug": "federal-mermer",
+        "name": "Federal Mermer",
+        "latitude": "40.25510500",
+        "longitude": "29.90350600",
+        "network": {
+          "name": "ROYAL",
+          "slug": "royal"
+        },
+        "sockets_summary": {
+          "total": 1,
+          "ultra_fast": 0,
+          "very_fast": 0,
+          "fast": 0,
+          "slow": 1
+        }
+      },
+      {
+        "id": 5277,
+        "slug": "mersu-alabalik",
+        "name": "Mersu Alabalık",
+        "latitude": "39.88742200",
+        "longitude": "29.98311900",
+        "network": {
+          "name": "VOLTRUN",
+          "slug": "voltrun"
+        },
+        "sockets_summary": {
+          "total": 1,
+          "ultra_fast": 0,
+          "very_fast": 0,
+          "fast": 0,
+          "slow": 1
+        }
+      },
+      {
+        "id": 5305,
+        "slug": "orallar-petrol",
+        "name": "Orallar Petrol",
+        "latitude": "40.17733300",
+        "longitude": "30.51353000",
+        "network": {
+          "name": "zes",
+          "slug": "zes"
+        },
+        "sockets_summary": {
+          "total": 1,
+          "ultra_fast": 0,
+          "very_fast": 0,
+          "fast": 0,
+          "slow": 1
+        }
+      },
+      {
+        "id": 5330,
+        "slug": "shell-bozuyuk-giris",
+        "name": "Shell Bozüyük Giriş",
+        "latitude": "39.91230000",
+        "longitude": "29.99570000",
+        "network": {
+          "name": "Trugo",
+          "slug": "trugo"
+        },
+        "sockets_summary": {
+          "total": 2,
+          "ultra_fast": 0,
+          "very_fast": 2,
+          "fast": 0,
+          "slow": 0
+        }
+      },
+      {
+        "id": 5389,
+        "slug": "grand-cali-otel",
+        "name": "Grand Çalı Otel",
+        "latitude": "39.90227100",
+        "longitude": "30.03343700",
+        "network": {
+          "name": "zes",
+          "slug": "zes"
+        },
+        "sockets_summary": {
+          "total": 2,
+          "ultra_fast": 0,
+          "very_fast": 0,
+          "fast": 0,
+          "slow": 2
+        }
+      },
+      {
+        "id": 5388,
+        "slug": "bozuyuk-sarar-outlet-eskisehir-yonu",
+        "name": "Bozüyük Sarar Outlet Eskişehir Yönü",
+        "latitude": "39.91502700",
+        "longitude": "30.01347100",
+        "network": {
+          "name": "zes",
+          "slug": "zes"
+        },
+        "sockets_summary": {
+          "total": 12,
+          "ultra_fast": 12,
+          "very_fast": 0,
+          "fast": 0,
+          "slow": 0
+        }
+      },
+      {
+        "id": 5396,
+        "slug": "pgp-petrol-osmaneli-1blue-enerji",
+        "name": "Pgp Petrol Osmaneli-1#blue Enerji#",
+        "latitude": "40.35840000",
+        "longitude": "30.01340000",
+        "network": {
+          "name": "ŞarjMatik",
+          "slug": "sarjmatik"
+        },
+        "sockets_summary": {
+          "total": 1,
+          "ultra_fast": 0,
+          "very_fast": 0,
+          "fast": 0,
+          "slow": 1
+        }
+      },
+      {
+        "id": 5437,
+        "slug": "kofteci-yusuf-osmaneli",
+        "name": "Köfteci Yusuf Osmaneli",
+        "latitude": "40.36832000",
+        "longitude": "30.03499000",
+        "network": {
+          "name": "Trugo",
+          "slug": "trugo"
+        },
+        "sockets_summary": {
+          "total": 6,
+          "ultra_fast": 0,
+          "very_fast": 6,
+          "fast": 0,
+          "slow": 0
+        }
+      },
+      {
+        "id": 5411,
+        "slug": "malaman-petrol",
+        "name": "Malaman Petrol",
+        "latitude": "40.32585500",
+        "longitude": "30.06006200",
+        "network": {
+          "name": "zes",
+          "slug": "zes"
+        },
+        "sockets_summary": {
+          "total": 2,
+          "ultra_fast": 0,
+          "very_fast": 0,
+          "fast": 0,
+          "slow": 2
+        }
+      },
+      {
+        "id": 5463,
+        "slug": "balcilar-petrol",
+        "name": "Balcılar Petrol",
+        "latitude": "40.05554900",
+        "longitude": "30.38480100",
+        "network": {
+          "name": "zes",
+          "slug": "zes"
+        },
+        "sockets_summary": {
+          "total": 2,
+          "ultra_fast": 0,
+          "very_fast": 0,
+          "fast": 0,
+          "slow": 2
+        }
+      },
+      {
+        "id": 5469,
+        "slug": "bilecik-hukumet-meydani",
+        "name": "Bilecik Hükümet Meydanı",
+        "latitude": "40.14445000",
+        "longitude": "29.98193000",
+        "network": {
+          "name": "Trugo",
+          "slug": "trugo"
+        },
+        "sockets_summary": {
+          "total": 2,
+          "ultra_fast": 0,
+          "very_fast": 2,
+          "fast": 0,
+          "slow": 0
+        }
+      },
+      {
+        "id": 5464,
+        "slug": "bilecik-icmeler-tesisi",
+        "name": "Bilecik İçmeler Tesisi",
+        "latitude": "40.40285100",
+        "longitude": "30.02014500",
+        "network": {
+          "name": "zes",
+          "slug": "zes"
+        },
+        "sockets_summary": {
+          "total": 2,
+          "ultra_fast": 0,
+          "very_fast": 0,
+          "fast": 0,
+          "slow": 2
+        }
+      },
+      {
+        "id": 5473,
+        "slug": "gol-teks-petrol",
+        "name": "Göl-Teks Petrol",
+        "latitude": "40.28116600",
+        "longitude": "30.33044600",
+        "network": {
+          "name": "zes",
+          "slug": "zes"
+        },
+        "sockets_summary": {
+          "total": 2,
+          "ultra_fast": 0,
+          "very_fast": 0,
+          "fast": 0,
+          "slow": 2
+        }
+      },
+      {
+        "id": 5359,
+        "slug": "aytemiz-bilecik",
+        "name": "Aytemiz, Bilecik",
+        "latitude": "40.16169400",
+        "longitude": "29.97794400",
+        "network": {
+          "name": "eşarj",
+          "slug": "esarj"
+        },
+        "sockets_summary": {
+          "total": 2,
+          "ultra_fast": 0,
+          "very_fast": 0,
+          "fast": 2,
+          "slow": 0
+        }
+      },
+      {
+        "id": 5460,
+        "slug": "bilecik-bozuyuk-kofteci-yusuf-sarj",
+        "name": "Bilecik Bozüyük Köfteci Yusuf Şarj",
+        "latitude": "39.90260800",
+        "longitude": "30.02849000",
+        "network": {
+          "name": "KÖFTECİ YUSUF",
+          "slug": "kofteci-yusuf"
+        },
+        "sockets_summary": {
+          "total": 6,
+          "ultra_fast": 0,
+          "very_fast": 6,
+          "fast": 0,
+          "slow": 0
+        }
+      },
+      {
+        "id": 19441,
+        "slug": "shell-bilecik",
+        "name": "Shell Bilecik",
+        "latitude": "40.13567200",
+        "longitude": "30.02317900",
+        "network": {
+          "name": "SHELL",
+          "slug": "shell"
+        },
+        "sockets_summary": {
+          "total": 2,
+          "ultra_fast": 2,
+          "very_fast": 0,
+          "fast": 0,
+          "slow": 0
+        }
+      },
+      {
+        "id": 13040,
+        "slug": "bilecik-osb",
+        "name": "Bilecik OSB",
+        "latitude": "40.16887500",
+        "longitude": "29.97853000",
+        "network": {
+          "name": "wat mobilite",
+          "slug": "wat-mobilite"
+        },
+        "sockets_summary": {
+          "total": 2,
+          "ultra_fast": 0,
+          "very_fast": 2,
+          "fast": 0,
+          "slow": 0
+        }
+      },
+      {
+        "id": 5383,
+        "slug": "bozuyuk-sarar-outlet-istanbul-yonu",
+        "name": "Bozüyük Sarar Outlet İstanbul Yönü",
+        "latitude": "39.91751900",
+        "longitude": "30.01502000",
+        "network": {
+          "name": "zes",
+          "slug": "zes"
+        },
+        "sockets_summary": {
+          "total": 12,
+          "ultra_fast": 12,
+          "very_fast": 0,
+          "fast": 0,
+          "slow": 0
+        }
+      },
+      {
+        "id": 5203,
+        "slug": "opet-seker-petrol-1",
+        "name": "Opet Şeker Petrol 1",
+        "latitude": "39.89495900",
+        "longitude": "30.06146800",
+        "network": {
+          "name": "wat mobilite",
+          "slug": "wat-mobilite"
+        },
+        "sockets_summary": {
+          "total": 2,
+          "ultra_fast": 0,
+          "very_fast": 2,
+          "fast": 0,
+          "slow": 0
+        }
+      },
+      {
+        "id": 5186,
+        "slug": "yildizogullari-akaryakit",
+        "name": "Yıldızoğulları Akaryakıt",
+        "latitude": "40.02717500",
+        "longitude": "30.17811000",
+        "network": {
+          "name": "zes",
+          "slug": "zes"
+        },
+        "sockets_summary": {
+          "total": 2,
+          "ultra_fast": 0,
+          "very_fast": 0,
+          "fast": 0,
+          "slow": 2
+        }
+      },
+      {
+        "id": 5087,
+        "slug": "bozuyuk-sarar-outlet-istanbul-yonu-1",
+        "name": "Bozüyük Sarar Outlet İstanbul Yönü 1",
+        "latitude": "39.91699000",
+        "longitude": "30.01576300",
+        "network": {
+          "name": "zes",
+          "slug": "zes"
+        },
+        "sockets_summary": {
+          "total": 1,
+          "ultra_fast": 0,
+          "very_fast": 1,
+          "fast": 0,
+          "slow": 0
+        }
+      },
+      {
+        "id": 15459,
+        "slug": "shell-osmaneli",
+        "name": "Shell Osmaneli",
+        "latitude": "40.38496800",
+        "longitude": "29.99516100",
+        "network": {
+          "name": "SHELL",
+          "slug": "shell"
+        },
+        "sockets_summary": {
+          "total": 4,
+          "ultra_fast": 4,
+          "very_fast": 0,
+          "fast": 0,
+          "slow": 0
+        }
+      },
+      {
+        "id": 19561,
+        "slug": "po-bozuyuk-otosar-bursa-yonu",
+        "name": "PO Bozüyük-Otosar Bursa Yönü",
+        "latitude": "39.95719500",
+        "longitude": "30.01600100",
+        "network": {
+          "name": "5 şarj",
+          "slug": "5-sarj"
+        },
+        "sockets_summary": {
+          "total": 4,
+          "ultra_fast": 0,
+          "very_fast": 4,
+          "fast": 0,
+          "slow": 0
+        }
+      },
+      {
+        "id": 5471,
+        "slug": "bilecik-bozuyuk-kofteci-yusuf-sarj",
+        "name": "Bilecik Bozüyük Köfteci Yusuf Şarj",
+        "latitude": "39.90945000",
+        "longitude": "30.01931000",
+        "network": {
+          "name": "KÖFTECİ YUSUF",
+          "slug": "kofteci-yusuf"
+        },
+        "sockets_summary": {
+          "total": 5,
+          "ultra_fast": 0,
+          "very_fast": 2,
+          "fast": 0,
+          "slow": 3
+        }
+      },
+      {
+        "id": 5267,
+        "slug": "aytemiz-bilecik",
+        "name": "Aytemiz, Bilecik",
+        "latitude": "39.88822200",
+        "longitude": "29.93858300",
+        "network": {
+          "name": "eşarj",
+          "slug": "esarj"
+        },
+        "sockets_summary": {
+          "total": 2,
+          "ultra_fast": 0,
+          "very_fast": 2,
+          "fast": 0,
+          "slow": 0
+        }
+      },
+      {
+        "id": 5247,
+        "slug": "astorsarj-bozuyuk-sarar-outlet-eskisehir-yonu-elektrikli-arac-sarj-istasyonu",
+        "name": "Astorşarj Bozüyük Sarar Outlet Eskişehir Yönü",
+        "latitude": "39.90261700",
+        "longitude": "30.02848000",
+        "network": {
+          "name": "ASTORŞARJ",
+          "slug": "astorsarj"
+        },
+        "sockets_summary": {
+          "total": 4,
+          "ultra_fast": 4,
+          "very_fast": 0,
+          "fast": 0,
+          "slow": 0
+        }
+      },
+      {
+        "id": 19179,
+        "slug": "astorsarj-bilecik-gomlek-sanayi",
+        "name": "Astorşarj Bilecik Gömlek Sanayi",
+        "latitude": "40.25679800",
+        "longitude": "30.02060500",
+        "network": {
+          "name": "ASTORŞARJ",
+          "slug": "astorsarj"
+        },
+        "sockets_summary": {
+          "total": 2,
+          "ultra_fast": 0,
+          "very_fast": 2,
+          "fast": 0,
+          "slow": 0
+        }
+      },
+      {
+        "id": 5311,
+        "slug": "astorsarj-bozuyuk-sarar-outlet-bursa-yonu-elektrikli-arac-sarj-istasyonu",
+        "name": "Astorşarj Bozüyük Sarar Outlet Bursa Yönü",
+        "latitude": "39.91636000",
+        "longitude": "30.01830000",
+        "network": {
+          "name": "ASTORŞARJ",
+          "slug": "astorsarj"
+        },
+        "sockets_summary": {
+          "total": 4,
+          "ultra_fast": 4,
+          "very_fast": 0,
+          "fast": 0,
+          "slow": 0
+        }
+      }
+    ],
+    "meta": {
+      "total": 37,
+      "city": "bilecik"
+    }
+  }
+}

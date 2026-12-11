@@ -1,0 +1,266 @@
+{
+  "recorded": true,
+  "request": {
+    "method": "GET",
+    "path": "/charging-stations",
+    "query": {
+      "limit": 2,
+      "city": "ankara"
+    },
+    "auth": true
+  },
+  "status": 200,
+  "headers": {
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "999",
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": [
+      {
+        "id": 11395,
+        "station_epdk_id": "ŞRJ/9238",
+        "epdk_id": "srj9238",
+        "name": "Kentpark Avm",
+        "slug": "kentpark",
+        "network": {
+          "id": 72,
+          "name": "NEVA ŞARJ",
+          "slug": "neva-sarj",
+          "company_name": "NEVA İÇ VE DIŞ TİCARET ANONİM ŞİRKETİ",
+          "phone": "4441453",
+          "email": "info@nevasarj.com",
+          "website_url": "https://www.nevasarj.com"
+        },
+        "city": {
+          "id": 7,
+          "name": "Ankara",
+          "slug": "ankara",
+          "plaka": "06",
+          "tkgm_id": "28",
+          "osm_relation_id": "223422",
+          "longitude": 32.85411,
+          "latitude": 39.92077
+        },
+        "district": {
+          "id": 72,
+          "name": "Çankaya"
+        },
+        "mahalle": null,
+        "address": "Mustafa Kemal Mahallesi  Kentpark Avm Önü Çankaya / ANKARA, Çankaya, Ankara",
+        "longitude": "32.77720200",
+        "latitude": "39.90859600",
+        "phone": "4441453",
+        "email": "info@nevasarj.com",
+        "service_type": "public",
+        "is_public": "true",
+        "is_green_station": "false",
+        "notes": "Ankara'nın Çankaya ilçesine bağlı Mustafa Kemal Mahallesi'nde, Kentpark AVM önünde stratejik bir konumda yer alan bu NEVA ŞARJ istasyonu, elektrikli araç kullanıcılarına geniş kapsamlı bir şarj çözümü sunmaktadır. Toplam 18 adet şarj soketine sahip olan istasyonda, 16 adet 120 kW DC_CCS soket ile ultra hızlı şarj imkanı sağlanırken, 2 adet 11 kW AC_TYPE2 soket de daha uzun süreli parklar ve dengeli şarj ihtiyaçları için idealdir. Halka açık olarak hizmet veren bu istasyon, alışveriş merkezini ziyaret edenler, çevredeki iş yerlerinde çalışanlar veya Kentpark'ta vakit geçirenler için aracını hızlıca doldurma veya uzun süreli park ederken şarj etme esnekliği sunar. Mustafa Kemal Mahallesi Kentpark Avm Önü Çankaya / ANKARA adresinden kolayca erişilebilir.",
+        "station_status": "active",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/ankara/kentpark-neva-sarj",
+        "map_url": "https://www.google.com/maps?q=39.908596,32.777202",
+        "error_message": null,
+        "sockets": [
+          {
+            "id": 5113400,
+            "socket_number": "SKT/21660",
+            "socket_type": "DC",
+            "socket_standard": "DC_CCS",
+            "power_kw": 120,
+            "status": "available",
+            "error_message": null,
+            "created_at": "2026-12-11T00:00:15.000000Z",
+            "updated_at": "2026-12-11T00:00:15.000000Z"
+          },
+          {
+            "id": 5113401,
+            "socket_number": "SKT/21661",
+            "socket_type": "DC",
+            "socket_standard": "DC_CCS",
+            "power_kw": 120,
+            "status": "available",
+            "error_message": null,
+            "created_at": "2026-12-11T00:00:15.000000Z",
+            "updated_at": "2026-12-11T00:00:15.000000Z"
+          },
+          {
+            "id": 5113402,
+            "socket_number": "SKT/21662",
+            "socket_type": "DC",
+            "socket_standard": "DC_CCS",
+            "power_kw": 120,
+            "status": "available",
+            "error_message": null,
+            "created_at": "2026-12-11T00:00:15.000000Z",
+            "updated_at": "2026-12-11T00:00:15.000000Z"
+          },
+          {
+            "id": 5113403,
+            "socket_number": "SKT/21663",
+            "socket_type": "DC",
+            "socket_standard": "DC_CCS",
+            "power_kw": 120,
+            "status": "available",
+            "error_message": null,
+            "created_at": "2026-12-11T00:00:15.000000Z",
+            "updated_at": "2026-12-11T00:00:15.000000Z"
+          },
+          {
+            "id": 5113404,
+            "socket_number": "SKT/21664",
+            "socket_type": "DC",
+            "socket_standard": "DC_CCS",
+            "power_kw": 120,
+            "status": "available",
+            "error_message": null,
+            "created_at": "2026-12-11T00:00:15.000000Z",
+            "updated_at": "2026-12-11T00:00:15.000000Z"
+          },
+          {
+            "id": 5113405,
+            "socket_number": "SKT/21665",
+            "socket_type": "DC",
+            "socket_standard": "DC_CCS",
+            "power_kw": 120,
+            "status": "available",
+            "error_message": null,
+            "created_at": "2026-12-11T00:00:15.000000Z",
+            "updated_at": "2026-12-11T00:00:15.000000Z"
+          },
+          {
+            "id": 5113406,
+            "socket_number": "SKT/40251",
+            "socket_type": "DC",
+            "socket_standard": "DC_CCS",
+            "power_kw": 120,
+            "status": "available",
+            "error_message": null,
+            "created_at": "2026-12-11T00:00:15.000000Z",
+            "updated_at": "2026-12-11T00:00:15.000000Z"
+          },
+          {
+            "id": 5113407,
+            "socket_number": "SKT/40252",
+            "socket_type": "DC",
+            "socket_standard": "DC_CCS",
+            "power_kw": 120,
+            "status": "available",
+            "error_message": null,
+            "created_at": "2026-12-11T00:00:15.000000Z",
+            "updated_at": "2026-12-11T00:00:15.000000Z"
+          },
+          {
+            "id": 5113408,
+            "socket_number": "SKT/50486",
+            "socket_type": "DC",
+            "socket_standard": "DC_CCS",
+            "power_kw": 120,
+            "status": "available",
+            "error_message": null,
+            "created_at": "2026-12-11T00:00:15.000000Z",
+            "updated_at": "2026-12-11T00:00:15.000000Z"
+          },
+          {
+            "id": 5113409,
+            "socket_number": "SKT/50487",
+            "socket_type": "DC",
+            "socket_standard": "DC_CCS",
+            "power_kw": 120,
+            "status": "available",
+            "error_message": null,
+            "created_at": "2026-12-11T00:00:15.000000Z",
+            "updated_at": "2026-12-11T00:00:15.000000Z"
+          }
+        ],
+        "distance": null,
+        "created_at": "2025-09-14T22:14:50.000000Z",
+        "updated_at": "2026-08-11T07:49:27.000000Z"
+      },
+      {
+        "id": 11329,
+        "station_epdk_id": "ŞRJ/8141",
+        "epdk_id": "srj8141",
+        "name": "Armada AVM",
+        "slug": "armada-avm",
+        "network": {
+          "id": 177,
+          "name": "Trugo",
+          "slug": "trugo",
+          "company_name": "TRUGO AKILLI ŞARJ ÇÖZÜMLERİ SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+          "phone": "08508087846",
+          "email": "trugocare@trugo.com.tr",
+          "website_url": "https://www.trugo.com.tr"
+        },
+        "city": {
+          "id": 7,
+          "name": "Ankara",
+          "slug": "ankara",
+          "plaka": "06",
+          "tkgm_id": "28",
+          "osm_relation_id": "223422",
+          "longitude": 32.85411,
+          "latitude": 39.92077
+        },
+        "district": {
+          "id": 90,
+          "name": "Yenimahalle"
+        },
+        "mahalle": null,
+        "address": "Beştepe Mahallesi Dumlupınar Sokağı Yenimahalle / ANKARA, Yenimahalle, Ankara",
+        "longitude": "32.80874500",
+        "latitude": "39.91308300",
+        "phone": "08508087846",
+        "email": "trugocare@trugo.com.tr",
+        "service_type": "public",
+        "is_public": "true",
+        "is_green_station": "true",
+        "notes": "Ankara'nın Yenimahalle ilçesinde, Beştepe Mahallesi'ndeki Armada AVM'de konumlanan bu Trugo şarj istasyonu, elektrikli araç sahiplerine yüksek hızlı DC şarj imkanı sunar. Toplam 2 adet DC_CCS soketine sahip olan istasyon, her bir soketten 180 kW DC güç sağlayarak aracınızı kısa sürede doldurmanıza olanak tanır. Özellikle alışveriş, sinema veya restoran ziyaretleri gibi uzun süreli AVM aktiviteleri sırasında aracını hızla şarj etmek isteyen kullanıcılar için idealdir. Halka açık olarak hizmet veren bu istasyona, Armada AVM otoparkından kolayca erişilebilir.",
+        "station_status": "active",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/ankara/armada-avm-trugo",
+        "map_url": "https://www.google.com/maps?q=39.913083,32.808745",
+        "error_message": null,
+        "sockets": [
+          {
+            "id": 5126758,
+            "socket_number": "SKT/18629",
+            "socket_type": "DC",
+            "socket_standard": "DC_CCS",
+            "power_kw": 180,
+            "status": "available",
+            "error_message": null,
+            "created_at": "2026-12-11T00:00:32.000000Z",
+            "updated_at": "2026-12-11T00:00:32.000000Z"
+          },
+          {
+            "id": 5126759,
+            "socket_number": "SKT/18630",
+            "socket_type": "DC",
+            "socket_standard": "DC_CCS",
+            "power_kw": 180,
+            "status": "available",
+            "error_message": null,
+            "created_at": "2026-12-11T00:00:32.000000Z",
+            "updated_at": "2026-12-11T00:00:32.000000Z"
+          }
+        ],
+        "distance": null,
+        "created_at": "2025-09-14T22:14:50.000000Z",
+        "updated_at": "2026-05-30T21:07:48.000000Z"
+      }
+    ],
+    "meta": {
+      "pagination": {
+        "page": 1,
+        "limit": 2,
+        "total_pages": 1091,
+        "total_results": 2182
+      },
+      "filters": {
+        "longitude": null,
+        "latitude": null,
+        "radius": null,
+        "search_term": null
+      }
+    }
+  }
+}

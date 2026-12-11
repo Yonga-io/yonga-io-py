@@ -1,0 +1,359 @@
+{
+  "recorded": true,
+  "request": {
+    "method": "GET",
+    "path": "/charging-stations/slugs",
+    "query": {
+      "city": "bilecik",
+      "web_status": "draft"
+    },
+    "auth": true
+  },
+  "status": 200,
+  "headers": {
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "999",
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": [
+      {
+        "slug": "bozuyuk-sarar-outlet-istanbul-yonu-1",
+        "city_slug": "bilecik",
+        "network_slug": "zes",
+        "yonga_path": "sarj-istasyonlari/bilecik/bozuyuk-sarar-outlet-istanbul-yonu-1-zes",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/bozuyuk-sarar-outlet-istanbul-yonu-1-zes",
+        "created_at": "2025-09-14T22:14:23.000000Z",
+        "updated_at": "2026-09-03T21:26:21.000000Z"
+      },
+      {
+        "slug": "egilmezler-petrol",
+        "city_slug": "bilecik",
+        "network_slug": "zes",
+        "yonga_path": "sarj-istasyonlari/bilecik/egilmezler-petrol-zes",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/egilmezler-petrol-zes",
+        "created_at": "2025-09-14T22:14:23.000000Z",
+        "updated_at": "2026-05-30T21:07:51.000000Z"
+      },
+      {
+        "slug": "baskoy-petrol",
+        "city_slug": "bilecik",
+        "network_slug": "zes",
+        "yonga_path": "sarj-istasyonlari/bilecik/baskoy-petrol-zes",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/baskoy-petrol-zes",
+        "created_at": "2025-09-14T22:14:23.000000Z",
+        "updated_at": "2026-05-30T21:07:29.000000Z"
+      },
+      {
+        "slug": "vezirhan",
+        "city_slug": "bilecik",
+        "network_slug": "rst-chargepoint",
+        "yonga_path": "sarj-istasyonlari/bilecik/vezirhan-rst-chargepoint",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/vezirhan-rst-chargepoint",
+        "created_at": "2025-09-14T22:14:23.000000Z",
+        "updated_at": "2026-05-30T21:06:23.000000Z"
+      },
+      {
+        "slug": "poyra",
+        "city_slug": "bilecik",
+        "network_slug": "rst-chargepoint",
+        "yonga_path": "sarj-istasyonlari/bilecik/poyra-rst-chargepoint",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/poyra-rst-chargepoint",
+        "created_at": "2025-09-14T22:14:23.000000Z",
+        "updated_at": "2026-05-30T21:06:25.000000Z"
+      },
+      {
+        "slug": "acar-restaurant",
+        "city_slug": "bilecik",
+        "network_slug": "zes",
+        "yonga_path": "sarj-istasyonlari/bilecik/acar-restaurant-zes",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/acar-restaurant-zes",
+        "created_at": "2025-09-14T22:14:23.000000Z",
+        "updated_at": "2026-08-13T21:17:36.000000Z"
+      },
+      {
+        "slug": "cennet-vadisi",
+        "city_slug": "bilecik",
+        "network_slug": "zes",
+        "yonga_path": "sarj-istasyonlari/bilecik/cennet-vadisi-zes",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/cennet-vadisi-zes",
+        "created_at": "2025-09-14T22:14:23.000000Z",
+        "updated_at": "2026-05-30T21:07:16.000000Z"
+      },
+      {
+        "slug": "tunel-restaurant",
+        "city_slug": "bilecik",
+        "network_slug": "zes",
+        "yonga_path": "sarj-istasyonlari/bilecik/tunel-restaurant-zes",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/tunel-restaurant-zes",
+        "created_at": "2025-09-14T22:14:23.000000Z",
+        "updated_at": "2026-05-30T21:05:40.000000Z"
+      },
+      {
+        "slug": "cingilli-kofte-restoran",
+        "city_slug": "bilecik",
+        "network_slug": "zes",
+        "yonga_path": "sarj-istasyonlari/bilecik/cingilli-kofte-restoran-zes",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/cingilli-kofte-restoran-zes",
+        "created_at": "2025-09-14T22:14:23.000000Z",
+        "updated_at": "2026-05-30T21:06:20.000000Z"
+      },
+      {
+        "slug": "yildizogullari-akaryakit",
+        "city_slug": "bilecik",
+        "network_slug": "zes",
+        "yonga_path": "sarj-istasyonlari/bilecik/yildizogullari-akaryakit-zes",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/yildizogullari-akaryakit-zes",
+        "created_at": "2025-09-14T22:14:23.000000Z",
+        "updated_at": "2026-05-30T21:05:40.000000Z"
+      },
+      {
+        "slug": "opet-seker-petrol-1",
+        "city_slug": "bilecik",
+        "network_slug": "wat-mobilite",
+        "yonga_path": "sarj-istasyonlari/bilecik/opet-seker-petrol-1-wat-mobilite",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/opet-seker-petrol-1-wat-mobilite",
+        "created_at": "2025-09-14T22:14:23.000000Z",
+        "updated_at": "2026-05-30T21:05:06.000000Z"
+      },
+      {
+        "slug": "opet-seker-petrol-2",
+        "city_slug": "bilecik",
+        "network_slug": "wat-mobilite",
+        "yonga_path": "sarj-istasyonlari/bilecik/opet-seker-petrol-2-wat-mobilite",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/opet-seker-petrol-2-wat-mobilite",
+        "created_at": "2025-09-14T22:14:23.000000Z",
+        "updated_at": "2026-05-30T21:05:35.000000Z"
+      },
+      {
+        "slug": "federal-mermer",
+        "city_slug": "bilecik",
+        "network_slug": "royal",
+        "yonga_path": "sarj-istasyonlari/bilecik/federal-mermer-royal",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/federal-mermer-royal",
+        "created_at": "2025-09-14T22:14:23.000000Z",
+        "updated_at": "2026-05-30T21:07:54.000000Z"
+      },
+      {
+        "slug": "astorsarj-bozuyuk-sarar-outlet-eskisehir-yonu-elektrikli-arac-sarj-istasyonu",
+        "city_slug": "bilecik",
+        "network_slug": "astorsarj",
+        "yonga_path": "sarj-istasyonlari/bilecik/astorsarj-bozuyuk-sarar-outlet-eskisehir-yonu-elektrikli-arac-sarj-istasyonu-astorsarj",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/astorsarj-bozuyuk-sarar-outlet-eskisehir-yonu-elektrikli-arac-sarj-istasyonu-astorsarj",
+        "created_at": "2025-09-14T22:14:23.000000Z",
+        "updated_at": "2026-12-10T00:01:17.000000Z"
+      },
+      {
+        "slug": "aytemiz-bilecik",
+        "city_slug": "bilecik",
+        "network_slug": "esarj",
+        "yonga_path": "sarj-istasyonlari/bilecik/aytemiz-bilecik-esarj",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/aytemiz-bilecik-esarj",
+        "created_at": "2025-09-14T22:14:23.000000Z",
+        "updated_at": "2026-09-03T21:26:35.000000Z"
+      },
+      {
+        "slug": "mersu-alabalik",
+        "city_slug": "bilecik",
+        "network_slug": "voltrun",
+        "yonga_path": "sarj-istasyonlari/bilecik/mersu-alabalik-voltrun",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/mersu-alabalik-voltrun",
+        "created_at": "2025-09-14T22:14:23.000000Z",
+        "updated_at": "2026-05-30T21:08:47.000000Z"
+      },
+      {
+        "slug": "orallar-petrol",
+        "city_slug": "bilecik",
+        "network_slug": "zes",
+        "yonga_path": "sarj-istasyonlari/bilecik/orallar-petrol-zes",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/orallar-petrol-zes",
+        "created_at": "2025-09-14T22:14:24.000000Z",
+        "updated_at": "2026-05-30T21:06:44.000000Z"
+      },
+      {
+        "slug": "astorsarj-bozuyuk-sarar-outlet-bursa-yonu-elektrikli-arac-sarj-istasyonu",
+        "city_slug": "bilecik",
+        "network_slug": "astorsarj",
+        "yonga_path": "sarj-istasyonlari/bilecik/astorsarj-bozuyuk-sarar-outlet-bursa-yonu-elektrikli-arac-sarj-istasyonu-astorsarj",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/astorsarj-bozuyuk-sarar-outlet-bursa-yonu-elektrikli-arac-sarj-istasyonu-astorsarj",
+        "created_at": "2025-09-14T22:14:24.000000Z",
+        "updated_at": "2026-12-10T00:01:16.000000Z"
+      },
+      {
+        "slug": "shell-bozuyuk-giris",
+        "city_slug": "bilecik",
+        "network_slug": "trugo",
+        "yonga_path": "sarj-istasyonlari/bilecik/shell-bozuyuk-giris-trugo",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/shell-bozuyuk-giris-trugo",
+        "created_at": "2025-09-14T22:14:24.000000Z",
+        "updated_at": "2026-05-30T21:07:22.000000Z"
+      },
+      {
+        "slug": "aytemiz-bilecik",
+        "city_slug": "bilecik",
+        "network_slug": "esarj",
+        "yonga_path": "sarj-istasyonlari/bilecik/aytemiz-bilecik-esarj",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/aytemiz-bilecik-esarj",
+        "created_at": "2025-09-14T22:14:24.000000Z",
+        "updated_at": "2026-09-03T21:26:41.000000Z"
+      },
+      {
+        "slug": "bozuyuk-sarar-outlet-istanbul-yonu",
+        "city_slug": "bilecik",
+        "network_slug": "zes",
+        "yonga_path": "sarj-istasyonlari/bilecik/bozuyuk-sarar-outlet-istanbul-yonu-zes",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/bozuyuk-sarar-outlet-istanbul-yonu-zes",
+        "created_at": "2025-09-14T22:14:24.000000Z",
+        "updated_at": "2026-05-30T21:07:00.000000Z"
+      },
+      {
+        "slug": "bozuyuk-sarar-outlet-eskisehir-yonu",
+        "city_slug": "bilecik",
+        "network_slug": "zes",
+        "yonga_path": "sarj-istasyonlari/bilecik/bozuyuk-sarar-outlet-eskisehir-yonu-zes",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/bozuyuk-sarar-outlet-eskisehir-yonu-zes",
+        "created_at": "2025-09-14T22:14:24.000000Z",
+        "updated_at": "2026-08-13T21:18:38.000000Z"
+      },
+      {
+        "slug": "grand-cali-otel",
+        "city_slug": "bilecik",
+        "network_slug": "zes",
+        "yonga_path": "sarj-istasyonlari/bilecik/grand-cali-otel-zes",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/grand-cali-otel-zes",
+        "created_at": "2025-09-14T22:14:24.000000Z",
+        "updated_at": "2026-05-30T21:08:21.000000Z"
+      },
+      {
+        "slug": "pgp-petrol-osmaneli-1blue-enerji",
+        "city_slug": "bilecik",
+        "network_slug": "sarjmatik",
+        "yonga_path": "sarj-istasyonlari/bilecik/pgp-petrol-osmaneli-1blue-enerji-sarjmatik",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/pgp-petrol-osmaneli-1blue-enerji-sarjmatik",
+        "created_at": "2025-09-14T22:14:24.000000Z",
+        "updated_at": "2026-05-30T21:09:09.000000Z"
+      },
+      {
+        "slug": "malaman-petrol",
+        "city_slug": "bilecik",
+        "network_slug": "zes",
+        "yonga_path": "sarj-istasyonlari/bilecik/malaman-petrol-zes",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/malaman-petrol-zes",
+        "created_at": "2025-09-14T22:14:24.000000Z",
+        "updated_at": "2026-08-13T21:18:03.000000Z"
+      },
+      {
+        "slug": "kofteci-yusuf-osmaneli",
+        "city_slug": "bilecik",
+        "network_slug": "trugo",
+        "yonga_path": "sarj-istasyonlari/bilecik/kofteci-yusuf-osmaneli-trugo",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/kofteci-yusuf-osmaneli-trugo",
+        "created_at": "2025-09-14T22:14:24.000000Z",
+        "updated_at": "2026-05-30T21:06:19.000000Z"
+      },
+      {
+        "slug": "bilecik-bozuyuk-kofteci-yusuf-sarj",
+        "city_slug": "bilecik",
+        "network_slug": "kofteci-yusuf",
+        "yonga_path": "sarj-istasyonlari/bilecik/bilecik-bozuyuk-kofteci-yusuf-sarj-kofteci-yusuf",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/bilecik-bozuyuk-kofteci-yusuf-sarj-kofteci-yusuf",
+        "created_at": "2025-09-14T22:14:24.000000Z",
+        "updated_at": "2026-09-03T21:26:55.000000Z"
+      },
+      {
+        "slug": "balcilar-petrol",
+        "city_slug": "bilecik",
+        "network_slug": "zes",
+        "yonga_path": "sarj-istasyonlari/bilecik/balcilar-petrol-zes",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/balcilar-petrol-zes",
+        "created_at": "2025-09-14T22:14:24.000000Z",
+        "updated_at": "2026-08-13T21:17:27.000000Z"
+      },
+      {
+        "slug": "bilecik-icmeler-tesisi",
+        "city_slug": "bilecik",
+        "network_slug": "zes",
+        "yonga_path": "sarj-istasyonlari/bilecik/bilecik-icmeler-tesisi-zes",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/bilecik-icmeler-tesisi-zes",
+        "created_at": "2025-09-14T22:14:24.000000Z",
+        "updated_at": "2026-05-30T21:07:03.000000Z"
+      },
+      {
+        "slug": "bilecik-hukumet-meydani",
+        "city_slug": "bilecik",
+        "network_slug": "trugo",
+        "yonga_path": "sarj-istasyonlari/bilecik/bilecik-hukumet-meydani-trugo",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/bilecik-hukumet-meydani-trugo",
+        "created_at": "2025-09-14T22:14:24.000000Z",
+        "updated_at": "2026-05-30T21:08:21.000000Z"
+      },
+      {
+        "slug": "bilecik-bozuyuk-kofteci-yusuf-sarj",
+        "city_slug": "bilecik",
+        "network_slug": "kofteci-yusuf",
+        "yonga_path": "sarj-istasyonlari/bilecik/bilecik-bozuyuk-kofteci-yusuf-sarj-kofteci-yusuf",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/bilecik-bozuyuk-kofteci-yusuf-sarj-kofteci-yusuf",
+        "created_at": "2025-09-14T22:14:24.000000Z",
+        "updated_at": "2026-09-03T21:26:55.000000Z"
+      },
+      {
+        "slug": "gol-teks-petrol",
+        "city_slug": "bilecik",
+        "network_slug": "zes",
+        "yonga_path": "sarj-istasyonlari/bilecik/gol-teks-petrol-zes",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/gol-teks-petrol-zes",
+        "created_at": "2025-09-14T22:14:24.000000Z",
+        "updated_at": "2026-05-30T21:07:39.000000Z"
+      },
+      {
+        "slug": "bilecik-osb",
+        "city_slug": "bilecik",
+        "network_slug": "wat-mobilite",
+        "yonga_path": "sarj-istasyonlari/bilecik/bilecik-osb-wat-mobilite",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/bilecik-osb-wat-mobilite",
+        "created_at": "2025-09-14T22:14:57.000000Z",
+        "updated_at": "2026-05-30T21:05:09.000000Z"
+      },
+      {
+        "slug": "shell-osmaneli",
+        "city_slug": "bilecik",
+        "network_slug": "shell",
+        "yonga_path": "sarj-istasyonlari/bilecik/shell-osmaneli-shell",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/shell-osmaneli-shell",
+        "created_at": "2026-05-30T21:04:50.000000Z",
+        "updated_at": "2026-05-30T21:04:50.000000Z"
+      },
+      {
+        "slug": "astorsarj-bilecik-gomlek-sanayi",
+        "city_slug": "bilecik",
+        "network_slug": "astorsarj",
+        "yonga_path": "sarj-istasyonlari/bilecik/astorsarj-bilecik-gomlek-sanayi-astorsarj",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/astorsarj-bilecik-gomlek-sanayi-astorsarj",
+        "created_at": "2026-10-20T00:01:20.000000Z",
+        "updated_at": "2026-12-10T00:01:17.000000Z"
+      },
+      {
+        "slug": "shell-bilecik",
+        "city_slug": "bilecik",
+        "network_slug": "shell",
+        "yonga_path": "sarj-istasyonlari/bilecik/shell-bilecik-shell",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/shell-bilecik-shell",
+        "created_at": "2026-11-18T00:01:37.000000Z",
+        "updated_at": "2026-11-18T00:01:37.000000Z"
+      },
+      {
+        "slug": "po-bozuyuk-otosar-bursa-yonu",
+        "city_slug": "bilecik",
+        "network_slug": "5-sarj",
+        "yonga_path": "sarj-istasyonlari/bilecik/po-bozuyuk-otosar-bursa-yonu-5-sarj",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/bilecik/po-bozuyuk-otosar-bursa-yonu-5-sarj",
+        "created_at": "2026-12-02T00:01:04.000000Z",
+        "updated_at": "2026-12-02T00:01:04.000000Z"
+      }
+    ],
+    "meta": {
+      "total": 37,
+      "web_status": "draft"
+    }
+  }
+}

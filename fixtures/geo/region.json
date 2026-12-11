@@ -1,0 +1,128 @@
+{
+  "recorded": true,
+  "request": {
+    "method": "GET",
+    "path": "/regions/marmara",
+    "query": {},
+    "auth": true
+  },
+  "status": 200,
+  "headers": {
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "984",
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "id": 1,
+      "name": "Marmara",
+      "slug": "marmara",
+      "coordinates": {
+        "lat": 40.588387350000005,
+        "lng": 28.3168838
+      },
+      "bounds": {
+        "northeast": {
+          "lat": 42.1048008,
+          "lng": 31.0124785
+        },
+        "southwest": {
+          "lat": 39.0719739,
+          "lng": 25.6212891
+        }
+      },
+      "cities": null,
+      "polygon": null,
+      "total_stations": 6912,
+      "total_networks": 152,
+      "total_ac_sockets": 14560,
+      "total_dc_sockets": 8706,
+      "total_power_kw": 1627668.1,
+      "top_networks": [
+        {
+          "network": {
+            "id": 179,
+            "name": "zes",
+            "slug": "zes"
+          },
+          "station_count": 648
+        },
+        {
+          "network": {
+            "id": 178,
+            "name": "VOLTRUN",
+            "slug": "voltrun"
+          },
+          "station_count": 509
+        },
+        {
+          "network": {
+            "id": 177,
+            "name": "Trugo",
+            "slug": "trugo"
+          },
+          "station_count": 495
+        },
+        {
+          "network": {
+            "id": 145,
+            "name": "ZEPLİN CAR rental",
+            "slug": "zeplin-car-rental"
+          },
+          "station_count": 347
+        },
+        {
+          "network": {
+            "id": 167,
+            "name": "wat mobilite",
+            "slug": "wat-mobilite"
+          },
+          "station_count": 291
+        },
+        {
+          "network": {
+            "id": 175,
+            "name": "eşarj",
+            "slug": "esarj"
+          },
+          "station_count": 264
+        },
+        {
+          "network": {
+            "id": 117,
+            "name": "beefull",
+            "slug": "beefull"
+          },
+          "station_count": 229
+        },
+        {
+          "network": {
+            "id": 85,
+            "name": "efish",
+            "slug": "efish"
+          },
+          "station_count": 198
+        },
+        {
+          "network": {
+            "id": 142,
+            "name": "ovolt",
+            "slug": "ovolt"
+          },
+          "station_count": 165
+        },
+        {
+          "network": {
+            "id": 166,
+            "name": "Otopriz",
+            "slug": "otopriz"
+          },
+          "station_count": 159
+        }
+      ]
+    },
+    "meta": {
+      "polygon_detail": null
+    }
+  }
+}

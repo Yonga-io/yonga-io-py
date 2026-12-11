@@ -1,0 +1,97 @@
+{
+  "recorded": true,
+  "request": {
+    "method": "GET",
+    "path": "/charging-stations",
+    "query": {
+      "limit": 2,
+      "city": "ankara",
+      "fields": "summary"
+    },
+    "auth": true
+  },
+  "status": 200,
+  "headers": {
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "998",
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": [
+      {
+        "id": 11395,
+        "name": "Kentpark Avm",
+        "slug": "kentpark",
+        "longitude": "32.77720200",
+        "latitude": "39.90859600",
+        "distance": null,
+        "network": {
+          "name": "NEVA ŞARJ",
+          "slug": "neva-sarj"
+        },
+        "city": {
+          "name": "Ankara",
+          "slug": "ankara"
+        },
+        "district": {
+          "name": "Çankaya",
+          "slug": "cankaya"
+        },
+        "is_green_station": "false",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/ankara/kentpark-neva-sarj",
+        "map_url": "https://www.google.com/maps?q=39.908596,32.777202",
+        "sockets_summary": {
+          "total": 10,
+          "ultra_fast": 0,
+          "very_fast": 10,
+          "fast": 0,
+          "slow": 0
+        }
+      },
+      {
+        "id": 11329,
+        "name": "Armada AVM",
+        "slug": "armada-avm",
+        "longitude": "32.80874500",
+        "latitude": "39.91308300",
+        "distance": null,
+        "network": {
+          "name": "Trugo",
+          "slug": "trugo"
+        },
+        "city": {
+          "name": "Ankara",
+          "slug": "ankara"
+        },
+        "district": {
+          "name": "Yenimahalle",
+          "slug": "yenimahalle"
+        },
+        "is_green_station": "true",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/ankara/armada-avm-trugo",
+        "map_url": "https://www.google.com/maps?q=39.913083,32.808745",
+        "sockets_summary": {
+          "total": 2,
+          "ultra_fast": 0,
+          "very_fast": 2,
+          "fast": 0,
+          "slow": 0
+        }
+      }
+    ],
+    "meta": {
+      "pagination": {
+        "page": 1,
+        "limit": 2,
+        "total_pages": 1091,
+        "total_results": 2182
+      },
+      "filters": {
+        "longitude": null,
+        "latitude": null,
+        "radius": null,
+        "search_term": null
+      }
+    }
+  }
+}

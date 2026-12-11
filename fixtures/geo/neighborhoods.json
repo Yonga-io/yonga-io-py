@@ -1,0 +1,67 @@
+{
+  "recorded": true,
+  "request": {
+    "method": "GET",
+    "path": "/cities/ankara/districts/cankaya",
+    "query": {
+      "limit": 3
+    },
+    "auth": true
+  },
+  "status": 200,
+  "headers": {
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "980",
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": [
+      {
+        "id": 11276,
+        "mahalle_name": "Akarlar",
+        "name": "Akarlar",
+        "slug": "akarlar",
+        "tkgm_id": "45396",
+        "osm_relation_id": null,
+        "polygon": null
+      },
+      {
+        "id": 11277,
+        "mahalle_name": "Akpınar",
+        "name": "Akpınar",
+        "slug": "akpinar",
+        "tkgm_id": "55928",
+        "osm_relation_id": null,
+        "polygon": null
+      },
+      {
+        "id": 11278,
+        "mahalle_name": "Alacaatlı",
+        "name": "Alacaatlı",
+        "slug": "alacaatli",
+        "tkgm_id": "123366",
+        "osm_relation_id": null,
+        "polygon": null
+      }
+    ],
+    "meta": {
+      "city": {
+        "id": 7,
+        "slug": "ankara",
+        "name": "Ankara"
+      },
+      "district": {
+        "id": 72,
+        "slug": "cankaya",
+        "name": "Çankaya"
+      },
+      "pagination": {
+        "page": 1,
+        "limit": 3,
+        "total_pages": 41,
+        "total_results": 121
+      },
+      "polygon_detail": null
+    }
+  }
+}

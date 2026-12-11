@@ -1,0 +1,26 @@
+{
+  "recorded": true,
+  "request": {
+    "method": "GET",
+    "path": "/charging-stations/no-such-station-xyz",
+    "query": {},
+    "auth": true
+  },
+  "status": 404,
+  "headers": {
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "977",
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": null,
+    "error": {
+      "status": 404,
+      "name": "NotFoundError",
+      "message": "Charging station not found",
+      "details": {
+        "slug": "no-such-station-xyz"
+      }
+    }
+  }
+}

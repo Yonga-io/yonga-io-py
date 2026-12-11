@@ -1,0 +1,42 @@
+{
+  "recorded": true,
+  "request": {
+    "method": "GET",
+    "path": "/charging-stations",
+    "query": {
+      "search_term": "ŞRJ/18971",
+      "fields": "id,slug,station_epdk_id",
+      "limit": 2
+    },
+    "auth": true
+  },
+  "status": 200,
+  "headers": {
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "992",
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": [
+      {
+        "id": 14743,
+        "slug": "corumbel-dc",
+        "station_epdk_id": "ŞRJ/18971"
+      }
+    ],
+    "meta": {
+      "pagination": {
+        "page": 1,
+        "limit": 2,
+        "total_pages": 1,
+        "total_results": 1
+      },
+      "filters": {
+        "longitude": null,
+        "latitude": null,
+        "radius": null,
+        "search_term": "ŞRJ/18971"
+      }
+    }
+  }
+}

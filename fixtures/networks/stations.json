@@ -1,0 +1,96 @@
+{
+  "recorded": true,
+  "request": {
+    "method": "GET",
+    "path": "/charging-networks/zes/stations",
+    "query": {
+      "limit": 2,
+      "fields": "summary"
+    },
+    "auth": true
+  },
+  "status": 200,
+  "headers": {
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "986",
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": [
+      {
+        "id": 13281,
+        "name": "Söğütönü Migros",
+        "slug": "sogutonu-migros",
+        "longitude": "30.45337600",
+        "latitude": "39.80010700",
+        "distance": null,
+        "network": {
+          "name": "zes",
+          "slug": "zes"
+        },
+        "city": {
+          "name": "Eskişehir",
+          "slug": "eskisehir"
+        },
+        "district": {
+          "name": "Tepebaşı",
+          "slug": "tepebasi"
+        },
+        "is_green_station": "true",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/eskisehir/sogutonu-migros-zes",
+        "map_url": "https://www.google.com/maps?q=39.800107,30.453376",
+        "sockets_summary": {
+          "total": 4,
+          "ultra_fast": 0,
+          "very_fast": 0,
+          "fast": 4,
+          "slow": 0
+        }
+      },
+      {
+        "id": 12762,
+        "name": "DoubleTree by Hilton Hotel Avanos",
+        "slug": "doubletree-by-hilton-hotel-avanos",
+        "longitude": "34.83023700",
+        "latitude": "38.71494600",
+        "distance": null,
+        "network": {
+          "name": "zes",
+          "slug": "zes"
+        },
+        "city": {
+          "name": "Nevşehir",
+          "slug": "nevsehir"
+        },
+        "district": {
+          "name": "Avanos",
+          "slug": "avanos"
+        },
+        "is_green_station": "true",
+        "yonga_url": "https://yonga.io/sarj-istasyonlari/nevsehir/doubletree-by-hilton-hotel-avanos-zes",
+        "map_url": "https://www.google.com/maps?q=38.714946,34.830237",
+        "sockets_summary": {
+          "total": 2,
+          "ultra_fast": 0,
+          "very_fast": 0,
+          "fast": 0,
+          "slow": 2
+        }
+      }
+    ],
+    "meta": {
+      "pagination": {
+        "page": 1,
+        "limit": 2,
+        "total_pages": 937,
+        "total_results": 1873
+      },
+      "filters": {
+        "longitude": null,
+        "latitude": null,
+        "radius": null,
+        "search_term": null
+      }
+    }
+  }
+}

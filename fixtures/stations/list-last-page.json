@@ -1,0 +1,186 @@
+{
+  "recorded": true,
+  "request": {
+    "method": "GET",
+    "path": "/charging-stations",
+    "query": {
+      "city": "bilecik",
+      "limit": 100,
+      "page": 1,
+      "fields": "id,name"
+    },
+    "auth": true
+  },
+  "status": 200,
+  "headers": {
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "994",
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": [
+      {
+        "id": 19561,
+        "name": "PO Bozüyük-Otosar Bursa Yönü"
+      },
+      {
+        "id": 19441,
+        "name": "Shell Bilecik"
+      },
+      {
+        "id": 19179,
+        "name": "Astorşarj Bilecik Gömlek Sanayi"
+      },
+      {
+        "id": 15459,
+        "name": "Shell Osmaneli"
+      },
+      {
+        "id": 13040,
+        "name": "Bilecik OSB"
+      },
+      {
+        "id": 5473,
+        "name": "Göl-Teks Petrol"
+      },
+      {
+        "id": 5471,
+        "name": "Bilecik Bozüyük Köfteci Yusuf Şarj"
+      },
+      {
+        "id": 5469,
+        "name": "Bilecik Hükümet Meydanı"
+      },
+      {
+        "id": 5464,
+        "name": "Bilecik İçmeler Tesisi"
+      },
+      {
+        "id": 5463,
+        "name": "Balcılar Petrol"
+      },
+      {
+        "id": 5460,
+        "name": "Bilecik Bozüyük Köfteci Yusuf Şarj"
+      },
+      {
+        "id": 5437,
+        "name": "Köfteci Yusuf Osmaneli"
+      },
+      {
+        "id": 5411,
+        "name": "Malaman Petrol"
+      },
+      {
+        "id": 5396,
+        "name": "Pgp Petrol Osmaneli-1#blue Enerji#"
+      },
+      {
+        "id": 5389,
+        "name": "Grand Çalı Otel"
+      },
+      {
+        "id": 5388,
+        "name": "Bozüyük Sarar Outlet Eskişehir Yönü"
+      },
+      {
+        "id": 5383,
+        "name": "Bozüyük Sarar Outlet İstanbul Yönü"
+      },
+      {
+        "id": 5359,
+        "name": "Aytemiz, Bilecik"
+      },
+      {
+        "id": 5330,
+        "name": "Shell Bozüyük Giriş"
+      },
+      {
+        "id": 5311,
+        "name": "Astorşarj Bozüyük Sarar Outlet Bursa Yönü"
+      },
+      {
+        "id": 5305,
+        "name": "Orallar Petrol"
+      },
+      {
+        "id": 5277,
+        "name": "Mersu Alabalık"
+      },
+      {
+        "id": 5267,
+        "name": "Aytemiz, Bilecik"
+      },
+      {
+        "id": 5247,
+        "name": "Astorşarj Bozüyük Sarar Outlet Eskişehir Yönü"
+      },
+      {
+        "id": 5239,
+        "name": "Federal Mermer"
+      },
+      {
+        "id": 5204,
+        "name": "Opet Şeker Petrol 2"
+      },
+      {
+        "id": 5203,
+        "name": "Opet Şeker Petrol 1"
+      },
+      {
+        "id": 5186,
+        "name": "Yıldızoğulları Akaryakıt"
+      },
+      {
+        "id": 5184,
+        "name": "Cıngılli Köfte Restoran"
+      },
+      {
+        "id": 5183,
+        "name": "Tünel Restaurant"
+      },
+      {
+        "id": 5180,
+        "name": "Cennet Vadisi"
+      },
+      {
+        "id": 5179,
+        "name": "Acar Restaurant"
+      },
+      {
+        "id": 5174,
+        "name": "Poyra"
+      },
+      {
+        "id": 5173,
+        "name": "Vezirhan"
+      },
+      {
+        "id": 5134,
+        "name": "Başköy Petrol"
+      },
+      {
+        "id": 5133,
+        "name": "Eğilmezler Petrol"
+      },
+      {
+        "id": 5087,
+        "name": "Bozüyük Sarar Outlet İstanbul Yönü 1"
+      }
+    ],
+    "meta": {
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "total_pages": 1,
+        "total_results": 37
+      },
+      "filters": {
+        "longitude": null,
+        "latitude": null,
+        "radius": null,
+        "search_term": null
+      }
+    }
+  }
+}

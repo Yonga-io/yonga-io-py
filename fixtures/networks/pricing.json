@@ -1,0 +1,28 @@
+{
+  "recorded": true,
+  "request": {
+    "method": "GET",
+    "path": "/charging-networks/zes/pricing",
+    "query": {},
+    "auth": true
+  },
+  "status": 200,
+  "headers": {
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "987",
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "id": 179,
+      "name": "zes",
+      "slug": "zes",
+      "yonga_url": "https://yonga.io/sarj-aglari/zes",
+      "fiyat_ac": "10.99",
+      "fiyat_dc_fast": "12.99",
+      "fiyat_dc_ultra_fast": "16.49",
+      "fiyat_desc": "Fiyatlar lokasyon bazlı değişebilir. Güncel fiyatlar Zes Mobil uygulamasının \"İstasyon Detay › Soket Seçimi › Şarj Başlat Butonu\" üzerinden görüntülenebilir. Şarj ücreti, kullanılan enerji (kWh) ile soket tarifesinin çarpılmasıyla hesaplanır. İşlem bittiğinde şarj cihazının çıkarılması gerekmektedir, aksi takdirde 15 dk sonra 150 TL, 30 dk sonra 300 TL, 45 dk sonra 450 TL, 60 dk sonra 500 TL ilave ücret uygulanacaktır. Mevcut rezervasyonun kullanılmaması veya iptal ... Son güncelleme: 25.10.2026",
+      "hasPrices": true
+    }
+  }
+}

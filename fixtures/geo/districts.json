@@ -1,0 +1,68 @@
+{
+  "recorded": true,
+  "request": {
+    "method": "GET",
+    "path": "/cities/ankara/districts",
+    "query": {
+      "limit": 3
+    },
+    "auth": true
+  },
+  "status": 200,
+  "headers": {
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "981",
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": [
+      {
+        "id": 66,
+        "tkgm_id": 159,
+        "name": "Akyurt",
+        "slug": "akyurt",
+        "coordinates": {
+          "lat": 40.125165,
+          "lng": 33.13538
+        },
+        "polygon": null
+      },
+      {
+        "id": 67,
+        "tkgm_id": 160,
+        "name": "Altındağ",
+        "slug": "altindag",
+        "coordinates": {
+          "lat": 39.994625,
+          "lng": 32.974025
+        },
+        "polygon": null
+      },
+      {
+        "id": 68,
+        "tkgm_id": 161,
+        "name": "Ayaş",
+        "slug": "ayas",
+        "coordinates": {
+          "lat": 40.026065,
+          "lng": 32.2486
+        },
+        "polygon": null
+      }
+    ],
+    "meta": {
+      "city": {
+        "id": 7,
+        "slug": "ankara",
+        "name": "Ankara"
+      },
+      "pagination": {
+        "page": 1,
+        "limit": 3,
+        "total_pages": 9,
+        "total_results": 26
+      },
+      "polygon_detail": null
+    }
+  }
+}

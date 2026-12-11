@@ -1,0 +1,1206 @@
+{
+  "recorded": true,
+  "request": {
+    "method": "GET",
+    "path": "/events/stations-changelog",
+    "query": {
+      "days": 7
+    },
+    "auth": true
+  },
+  "status": 200,
+  "headers": {
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "979",
+    "content-type": "application/json"
+  },
+  "body": {
+    "data": {
+      "added_stations": [
+        {
+          "id": 19684,
+          "station_epdk_id": "ŞRJ/24611",
+          "name": "Nişantaşı 1",
+          "slug": "nisantasi-1",
+          "network_name": "Gwesi",
+          "network_slug": "gwesi",
+          "created_at": "2026-12-11T00:01:11.000000Z",
+          "updated_at": "2026-12-11T00:01:11.000000Z"
+        },
+        {
+          "id": 19683,
+          "station_epdk_id": "ŞRJ/24609",
+          "name": "Vadistanbul Yeşil Otopark 2",
+          "slug": "vadistanbul-yesil-otopark-2",
+          "network_name": "efish",
+          "network_slug": "efish",
+          "created_at": "2026-12-11T00:00:54.000000Z",
+          "updated_at": "2026-12-11T00:00:54.000000Z"
+        },
+        {
+          "id": 19681,
+          "station_epdk_id": "ŞRJ/24607",
+          "name": "Gülsoy Oto Florya",
+          "slug": "gulsoy-oto-florya",
+          "network_name": "eşarj",
+          "network_slug": "esarj",
+          "created_at": "2026-12-11T00:00:40.000000Z",
+          "updated_at": "2026-12-11T00:00:40.000000Z"
+        },
+        {
+          "id": 19682,
+          "station_epdk_id": "ŞRJ/24608",
+          "name": "The Marmara, Antalya",
+          "slug": "the-marmara-antalya",
+          "network_name": "eşarj",
+          "network_slug": "esarj",
+          "created_at": "2026-12-11T00:00:40.000000Z",
+          "updated_at": "2026-12-11T00:00:40.000000Z"
+        },
+        {
+          "id": 19680,
+          "station_epdk_id": "ŞRJ/24606",
+          "name": "Huzur Apartmanı Ac-1",
+          "slug": "huzur-apartmani-ac-1",
+          "network_name": "beefull",
+          "network_slug": "beefull",
+          "created_at": "2026-12-11T00:00:29.000000Z",
+          "updated_at": "2026-12-11T00:00:29.000000Z"
+        },
+        {
+          "id": 19679,
+          "station_epdk_id": "ŞRJ/24614",
+          "name": "Özdilek Uşak AVM",
+          "slug": "ozdilek-usak-avm",
+          "network_name": "GIOEV",
+          "network_slug": "gioev",
+          "created_at": "2026-12-11T00:00:20.000000Z",
+          "updated_at": "2026-12-11T00:00:20.000000Z"
+        },
+        {
+          "id": 19678,
+          "station_epdk_id": "ŞRJ/24610",
+          "name": "Melisa Park Sitesi",
+          "slug": "melisa-park-sitesi",
+          "network_name": "Elaris",
+          "network_slug": "elaris",
+          "created_at": "2026-12-11T00:00:12.000000Z",
+          "updated_at": "2026-12-11T00:00:12.000000Z"
+        },
+        {
+          "id": 19677,
+          "station_epdk_id": "ŞRJ/24605",
+          "name": "Zeplin Kayalar Kule",
+          "slug": "zeplin-kayalar-kule",
+          "network_name": "ZEPLİN CAR rental",
+          "network_slug": "zeplin-car-rental",
+          "created_at": "2026-12-10T00:01:13.000000Z",
+          "updated_at": "2026-12-10T00:01:13.000000Z"
+        },
+        {
+          "id": 19676,
+          "station_epdk_id": "ŞRJ/24604",
+          "name": "Zeplin Mia Garden",
+          "slug": "zeplin-mia-garden",
+          "network_name": "ZEPLİN CAR rental",
+          "network_slug": "zeplin-car-rental",
+          "created_at": "2026-12-10T00:01:13.000000Z",
+          "updated_at": "2026-12-10T00:01:13.000000Z"
+        },
+        {
+          "id": 19675,
+          "station_epdk_id": "ŞRJ/24603",
+          "name": "Zeplin Mepa Bmw",
+          "slug": "zeplin-mepa-bmw",
+          "network_name": "ZEPLİN CAR rental",
+          "network_slug": "zeplin-car-rental",
+          "created_at": "2026-12-10T00:01:13.000000Z",
+          "updated_at": "2026-12-10T00:01:13.000000Z"
+        },
+        {
+          "id": 19674,
+          "station_epdk_id": "ŞRJ/24602",
+          "name": "Zeplin Gümüşhan Camii",
+          "slug": "zeplin-gumushan-camii",
+          "network_name": "ZEPLİN CAR rental",
+          "network_slug": "zeplin-car-rental",
+          "created_at": "2026-12-10T00:01:13.000000Z",
+          "updated_at": "2026-12-10T00:01:13.000000Z"
+        },
+        {
+          "id": 19673,
+          "station_epdk_id": "ŞRJ/24600",
+          "name": "Kullar Petrol Ofisi",
+          "slug": "kullar-petrol-ofisi",
+          "network_name": "Sepaş",
+          "network_slug": "sepas",
+          "created_at": "2026-12-10T00:01:04.000000Z",
+          "updated_at": "2026-12-10T00:01:04.000000Z"
+        },
+        {
+          "id": 19669,
+          "station_epdk_id": "ŞRJ/24559",
+          "name": "Antalya Havalimanı Dış Hatlar",
+          "slug": "antalya-havalimani-dis-hatlar",
+          "network_name": "zes",
+          "network_slug": "zes",
+          "created_at": "2026-12-10T00:00:57.000000Z",
+          "updated_at": "2026-12-10T00:00:57.000000Z"
+        },
+        {
+          "id": 19672,
+          "station_epdk_id": "ŞRJ/24565",
+          "name": "Doramar Resort Otel",
+          "slug": "doramar-resort-otel",
+          "network_name": "zes",
+          "network_slug": "zes",
+          "created_at": "2026-12-10T00:00:57.000000Z",
+          "updated_at": "2026-12-10T00:00:57.000000Z"
+        },
+        {
+          "id": 19671,
+          "station_epdk_id": "ŞRJ/24563",
+          "name": "Çekmeköy Nikah Sarayı",
+          "slug": "cekmekoy-nikah-sarayi",
+          "network_name": "zes",
+          "network_slug": "zes",
+          "created_at": "2026-12-10T00:00:57.000000Z",
+          "updated_at": "2026-12-10T00:00:57.000000Z"
+        },
+        {
+          "id": 19670,
+          "station_epdk_id": "ŞRJ/24560",
+          "name": "Referans 17 Çanakkale",
+          "slug": "referans-17-canakkale",
+          "network_name": "zes",
+          "network_slug": "zes",
+          "created_at": "2026-12-10T00:00:57.000000Z",
+          "updated_at": "2026-12-10T00:00:57.000000Z"
+        },
+        {
+          "id": 19668,
+          "station_epdk_id": "ŞRJ/24599",
+          "name": "Gebze Emlak Konutları 1. Etap",
+          "slug": "gebze-emlak-konutlari-1-etap",
+          "network_name": "AKSA ŞARJ",
+          "network_slug": "aksa-sarj",
+          "created_at": "2026-12-10T00:00:41.000000Z",
+          "updated_at": "2026-12-10T00:00:41.000000Z"
+        },
+        {
+          "id": 19666,
+          "station_epdk_id": "ŞRJ/24597",
+          "name": "Marmara Teras Park Ac-1",
+          "slug": "marmara-teras-park-ac-1",
+          "network_name": "beefull",
+          "network_slug": "beefull",
+          "created_at": "2026-12-10T00:00:32.000000Z",
+          "updated_at": "2026-12-10T00:00:32.000000Z"
+        },
+        {
+          "id": 19667,
+          "station_epdk_id": "ŞRJ/24601",
+          "name": "Aras Metro Sitesi Ac-1, Ac-2",
+          "slug": "aras-metro-sitesi-ac-1-ac-2",
+          "network_name": "beefull",
+          "network_slug": "beefull",
+          "created_at": "2026-12-10T00:00:32.000000Z",
+          "updated_at": "2026-12-10T00:00:32.000000Z"
+        },
+        {
+          "id": 19665,
+          "station_epdk_id": "ŞRJ/24598",
+          "name": "Lotus Teras Rezidans",
+          "slug": "lotus-teras-rezidans",
+          "network_name": "Elaris",
+          "network_slug": "elaris",
+          "created_at": "2026-12-10T00:00:14.000000Z",
+          "updated_at": "2026-12-10T00:00:14.000000Z"
+        },
+        {
+          "id": 19663,
+          "station_epdk_id": "ŞRJ/24580",
+          "name": "Topkapı-29",
+          "slug": "topkapi-29",
+          "network_name": "ORKOŞARJ",
+          "network_slug": "orkosarj",
+          "created_at": "2026-12-09T00:01:25.000000Z",
+          "updated_at": "2026-12-09T00:01:25.000000Z"
+        },
+        {
+          "id": 19664,
+          "station_epdk_id": "ŞRJ/24588",
+          "name": "Orkoşarj Vaditepe-10 Ac",
+          "slug": "orkosarj-vaditepe-10-ac",
+          "network_name": "ORKOŞARJ",
+          "network_slug": "orkosarj",
+          "created_at": "2026-12-09T00:01:25.000000Z",
+          "updated_at": "2026-12-09T00:01:25.000000Z"
+        },
+        {
+          "id": 19662,
+          "station_epdk_id": "ŞRJ/24513",
+          "name": "Orkoşarj Vaditepe-2 Dc",
+          "slug": "orkosarj-vaditepe-2-dc",
+          "network_name": "ORKOŞARJ",
+          "network_slug": "orkosarj",
+          "created_at": "2026-12-09T00:01:25.000000Z",
+          "updated_at": "2026-12-09T00:01:25.000000Z"
+        },
+        {
+          "id": 19661,
+          "station_epdk_id": "ŞRJ/24579",
+          "name": "Ege Diyaliz Merkezi",
+          "slug": "ege-diyaliz-merkezi",
+          "network_name": "wat mobilite",
+          "network_slug": "wat-mobilite",
+          "created_at": "2026-12-09T00:01:19.000000Z",
+          "updated_at": "2026-12-09T00:01:19.000000Z"
+        },
+        {
+          "id": 19660,
+          "station_epdk_id": "ŞRJ/24595",
+          "name": "Avrupa Konutları Yamanevler 1.etap -2 Rampa",
+          "slug": "avrupa-konutlari-yamanevler-1etap-2-rampa",
+          "network_name": "efish",
+          "network_slug": "efish",
+          "created_at": "2026-12-09T00:01:08.000000Z",
+          "updated_at": "2026-12-09T00:01:08.000000Z"
+        },
+        {
+          "id": 19659,
+          "station_epdk_id": "ŞRJ/24587",
+          "name": "Kayseri Felahiye Soylu Petrol",
+          "slug": "kayseri-felahiye-soylu-petrol",
+          "network_name": "KES",
+          "network_slug": "kes",
+          "created_at": "2026-12-09T00:00:57.000000Z",
+          "updated_at": "2026-12-09T00:00:57.000000Z"
+        },
+        {
+          "id": 19658,
+          "station_epdk_id": "ŞRJ/24584",
+          "name": "Sarıoğlan Kumaş Petrol",
+          "slug": "sarioglan-kumas-petrol",
+          "network_name": "KES",
+          "network_slug": "kes",
+          "created_at": "2026-12-09T00:00:57.000000Z",
+          "updated_at": "2026-12-09T00:00:57.000000Z"
+        },
+        {
+          "id": 19657,
+          "station_epdk_id": "ŞRJ/24577",
+          "name": "Kayseri Yahyalı Osmanlı Parkı",
+          "slug": "kayseri-yahyali-osmanli-parki",
+          "network_name": "KES",
+          "network_slug": "kes",
+          "created_at": "2026-12-09T00:00:57.000000Z",
+          "updated_at": "2026-12-09T00:00:57.000000Z"
+        },
+        {
+          "id": 19656,
+          "station_epdk_id": "ŞRJ/24596",
+          "name": "Tenet Topkapı Prime Sitesi",
+          "slug": "tenet-topkapi-prime-sitesi",
+          "network_name": "ovolt",
+          "network_slug": "ovolt",
+          "created_at": "2026-12-09T00:00:56.000000Z",
+          "updated_at": "2026-12-09T00:00:56.000000Z"
+        },
+        {
+          "id": 19655,
+          "station_epdk_id": "ŞRJ/24591",
+          "name": "Aymira Hotel & Spa",
+          "slug": "aymira-hotel-spa",
+          "network_name": "varr TM",
+          "network_slug": "varr-tm",
+          "created_at": "2026-12-09T00:00:55.000000Z",
+          "updated_at": "2026-12-09T00:00:55.000000Z"
+        },
+        {
+          "id": 19653,
+          "station_epdk_id": "ŞRJ/24583",
+          "name": "Gazipaşa Airport AVM",
+          "slug": "gazipasa-airport-avm",
+          "network_name": "eşarj",
+          "network_slug": "esarj",
+          "created_at": "2026-12-09T00:00:51.000000Z",
+          "updated_at": "2026-12-09T00:00:51.000000Z"
+        },
+        {
+          "id": 19654,
+          "station_epdk_id": "ŞRJ/24586",
+          "name": "Iconic Resort Beach Bodrum",
+          "slug": "iconic-resort-beach-bodrum",
+          "network_name": "eşarj",
+          "network_slug": "esarj",
+          "created_at": "2026-12-09T00:00:51.000000Z",
+          "updated_at": "2026-12-09T00:00:51.000000Z"
+        },
+        {
+          "id": 19652,
+          "station_epdk_id": "ŞRJ/24581",
+          "name": "Aytemiz, Demirpet Akaryakıt, Kocaeli",
+          "slug": "aytemiz-demirpet-akaryakit-kocaeli",
+          "network_name": "eşarj",
+          "network_slug": "esarj",
+          "created_at": "2026-12-09T00:00:51.000000Z",
+          "updated_at": "2026-12-09T00:00:51.000000Z"
+        },
+        {
+          "id": 19651,
+          "station_epdk_id": "ŞRJ/24590",
+          "name": "Çeltik Petrol Ofisi",
+          "slug": "celtik-petrol-ofisi",
+          "network_name": "Trugo",
+          "network_slug": "trugo",
+          "created_at": "2026-12-09T00:00:47.000000Z",
+          "updated_at": "2026-12-09T00:00:47.000000Z"
+        },
+        {
+          "id": 19649,
+          "station_epdk_id": "ŞRJ/24592",
+          "name": "Doruk Towers",
+          "slug": "doruk-towers",
+          "network_name": "solarşarj",
+          "network_slug": "solarsarj",
+          "created_at": "2026-12-09T00:00:27.000000Z",
+          "updated_at": "2026-12-09T00:00:27.000000Z"
+        },
+        {
+          "id": 19650,
+          "station_epdk_id": "ŞRJ/24593",
+          "name": "Sev Amerikan Lisesi",
+          "slug": "sev-amerikan-lisesi",
+          "network_name": "solarşarj",
+          "network_slug": "solarsarj",
+          "created_at": "2026-12-09T00:00:27.000000Z",
+          "updated_at": "2026-12-09T00:00:27.000000Z"
+        },
+        {
+          "id": 19648,
+          "station_epdk_id": "ŞRJ/24589",
+          "name": "Dur Yolcu Sarıkavak Dinlenme Tesisleri",
+          "slug": "dur-yolcu-sarikavak-dinlenme-tesisleri",
+          "network_name": "NEVA ŞARJ",
+          "network_slug": "neva-sarj",
+          "created_at": "2026-12-09T00:00:23.000000Z",
+          "updated_at": "2026-12-09T00:00:23.000000Z"
+        },
+        {
+          "id": 19647,
+          "station_epdk_id": "ŞRJ/24594",
+          "name": "T.halkbank Çanakkale Şube",
+          "slug": "thalkbank-canakkale-sube",
+          "network_name": "MAGIC LINE",
+          "network_slug": "magic-line",
+          "created_at": "2026-12-09T00:00:18.000000Z",
+          "updated_at": "2026-12-09T00:00:18.000000Z"
+        },
+        {
+          "id": 19646,
+          "station_epdk_id": "ŞRJ/24511",
+          "name": "Metropolcard Satış Ofisi",
+          "slug": "metropolcard-satis-ofisi",
+          "network_name": "powerpay by metropolcard",
+          "network_slug": "powerpay-by-metropolcard",
+          "created_at": "2026-12-08T00:01:17.000000Z",
+          "updated_at": "2026-12-08T00:01:17.000000Z"
+        },
+        {
+          "id": 19638,
+          "station_epdk_id": "ŞRJ/24500",
+          "name": "Okyanus Market",
+          "slug": "okyanus-market",
+          "network_name": "powerpay by metropolcard",
+          "network_slug": "powerpay-by-metropolcard",
+          "created_at": "2026-12-08T00:01:17.000000Z",
+          "updated_at": "2026-12-08T00:01:17.000000Z"
+        },
+        {
+          "id": 19639,
+          "station_epdk_id": "ŞRJ/24502",
+          "name": "Taşoluk Toki Konutları",
+          "slug": "tasoluk-toki-konutlari",
+          "network_name": "powerpay by metropolcard",
+          "network_slug": "powerpay-by-metropolcard",
+          "created_at": "2026-12-08T00:01:17.000000Z",
+          "updated_at": "2026-12-08T00:01:17.000000Z"
+        },
+        {
+          "id": 19640,
+          "station_epdk_id": "ŞRJ/24504",
+          "name": "Metropolcard Genel Müdürlük",
+          "slug": "metropolcard-genel-mudurluk",
+          "network_name": "powerpay by metropolcard",
+          "network_slug": "powerpay-by-metropolcard",
+          "created_at": "2026-12-08T00:01:17.000000Z",
+          "updated_at": "2026-12-08T00:01:17.000000Z"
+        },
+        {
+          "id": 19641,
+          "station_epdk_id": "ŞRJ/24506",
+          "name": "The Office Antalya AC-1",
+          "slug": "the-office-antalya-ac-1",
+          "network_name": "powerpay by metropolcard",
+          "network_slug": "powerpay-by-metropolcard",
+          "created_at": "2026-12-08T00:01:17.000000Z",
+          "updated_at": "2026-12-08T00:01:17.000000Z"
+        },
+        {
+          "id": 19642,
+          "station_epdk_id": "ŞRJ/24507",
+          "name": "The Office Antalya AC-2",
+          "slug": "the-office-antalya-ac-2",
+          "network_name": "powerpay by metropolcard",
+          "network_slug": "powerpay-by-metropolcard",
+          "created_at": "2026-12-08T00:01:17.000000Z",
+          "updated_at": "2026-12-08T00:01:17.000000Z"
+        },
+        {
+          "id": 19643,
+          "station_epdk_id": "ŞRJ/24508",
+          "name": "The Office Antalya AC-3",
+          "slug": "the-office-antalya-ac-3",
+          "network_name": "powerpay by metropolcard",
+          "network_slug": "powerpay-by-metropolcard",
+          "created_at": "2026-12-08T00:01:17.000000Z",
+          "updated_at": "2026-12-08T00:01:17.000000Z"
+        },
+        {
+          "id": 19644,
+          "station_epdk_id": "ŞRJ/24509",
+          "name": "The Office Antalya AC-4",
+          "slug": "the-office-antalya-ac-4",
+          "network_name": "powerpay by metropolcard",
+          "network_slug": "powerpay-by-metropolcard",
+          "created_at": "2026-12-08T00:01:17.000000Z",
+          "updated_at": "2026-12-08T00:01:17.000000Z"
+        },
+        {
+          "id": 19645,
+          "station_epdk_id": "ŞRJ/24510",
+          "name": "UKX Ofis Binası",
+          "slug": "ukx-ofis-binasi",
+          "network_name": "powerpay by metropolcard",
+          "network_slug": "powerpay-by-metropolcard",
+          "created_at": "2026-12-08T00:01:17.000000Z",
+          "updated_at": "2026-12-08T00:01:17.000000Z"
+        },
+        {
+          "id": 19637,
+          "station_epdk_id": "ŞRJ/24571",
+          "name": "Yıldırım Port AVM",
+          "slug": "zeplin-yildirim-port",
+          "network_name": "Trugo",
+          "network_slug": "trugo",
+          "created_at": "2026-12-08T00:01:16.000000Z",
+          "updated_at": "2026-12-10T00:00:40.000000Z"
+        },
+        {
+          "id": 19636,
+          "station_epdk_id": "ŞRJ/24566",
+          "name": "ISTOWN Mahmutbey Sitesi",
+          "slug": "istown-mahmutbey-sitesi",
+          "network_name": "wat mobilite",
+          "network_slug": "wat-mobilite",
+          "created_at": "2026-12-08T00:01:12.000000Z",
+          "updated_at": "2026-12-08T00:01:12.000000Z"
+        },
+        {
+          "id": 19635,
+          "station_epdk_id": "ŞRJ/24567",
+          "name": "Kayseri Tomarza",
+          "slug": "kayseri-tomarza",
+          "network_name": "KES",
+          "network_slug": "kes",
+          "created_at": "2026-12-08T00:00:50.000000Z",
+          "updated_at": "2026-12-08T00:00:50.000000Z"
+        },
+        {
+          "id": 19634,
+          "station_epdk_id": "ŞRJ/24562",
+          "name": "Parkur AVM",
+          "slug": "parkur-avm",
+          "network_name": "Trugo",
+          "network_slug": "trugo",
+          "created_at": "2026-12-08T00:00:40.000000Z",
+          "updated_at": "2026-12-08T00:00:40.000000Z"
+        },
+        {
+          "id": 19633,
+          "station_epdk_id": "ŞRJ/24561",
+          "name": "Fuzul Pendik Üstkaynarca",
+          "slug": "fuzul-pendik-ustkaynarca",
+          "network_name": "Trugo",
+          "network_slug": "trugo",
+          "created_at": "2026-12-08T00:00:40.000000Z",
+          "updated_at": "2026-12-08T00:00:40.000000Z"
+        },
+        {
+          "id": 19632,
+          "station_epdk_id": "ŞRJ/24570",
+          "name": "Otojet - Hektaş F.A.R.M.",
+          "slug": "otojet-hektas-farm",
+          "network_name": "Otojet",
+          "network_slug": "otojet",
+          "created_at": "2026-12-08T00:00:27.000000Z",
+          "updated_at": "2026-12-08T00:00:27.000000Z"
+        },
+        {
+          "id": 19631,
+          "station_epdk_id": "ŞRJ/24572",
+          "name": "Özdilek Kocaeli AVM",
+          "slug": "ozdilek-kocaeli-avm",
+          "network_name": "GIOEV",
+          "network_slug": "gioev",
+          "created_at": "2026-12-08T00:00:22.000000Z",
+          "updated_at": "2026-12-08T00:00:22.000000Z"
+        },
+        {
+          "id": 19630,
+          "station_epdk_id": "ŞRJ/24564",
+          "name": "Econ - Nesob 02",
+          "slug": "econ-nesob-02",
+          "network_name": "ENERGY CHARGING OPERATOR NETWORK ECON",
+          "network_slug": "energy-charging-operator-network-econ",
+          "created_at": "2026-12-08T00:00:08.000000Z",
+          "updated_at": "2026-12-08T00:00:08.000000Z"
+        },
+        {
+          "id": 19626,
+          "station_epdk_id": "ŞRJ/24550",
+          "name": "Zeplin İzmir Çınar Sitesi A-B",
+          "slug": "zeplin-izmir-cinar-sitesi-a-b",
+          "network_name": "ZEPLİN CAR rental",
+          "network_slug": "zeplin-car-rental",
+          "created_at": "2026-12-05T00:01:11.000000Z",
+          "updated_at": "2026-12-05T00:01:11.000000Z"
+        },
+        {
+          "id": 19629,
+          "station_epdk_id": "ŞRJ/24554",
+          "name": "Zeplin Erkam Evleri",
+          "slug": "zeplin-erkam-evleri",
+          "network_name": "ZEPLİN CAR rental",
+          "network_slug": "zeplin-car-rental",
+          "created_at": "2026-12-05T00:01:11.000000Z",
+          "updated_at": "2026-12-05T00:01:11.000000Z"
+        },
+        {
+          "id": 19628,
+          "station_epdk_id": "ŞRJ/24552",
+          "name": "Zeplin Nehirpark Sitesi B Blok",
+          "slug": "zeplin-nehirpark-sitesi-b-blok",
+          "network_name": "ZEPLİN CAR rental",
+          "network_slug": "zeplin-car-rental",
+          "created_at": "2026-12-05T00:01:11.000000Z",
+          "updated_at": "2026-12-05T00:01:11.000000Z"
+        },
+        {
+          "id": 19627,
+          "station_epdk_id": "ŞRJ/24551",
+          "name": "Zeplin Nehirpark Sitesi A Blok",
+          "slug": "zeplin-nehirpark-sitesi-a-blok",
+          "network_name": "ZEPLİN CAR rental",
+          "network_slug": "zeplin-car-rental",
+          "created_at": "2026-12-05T00:01:11.000000Z",
+          "updated_at": "2026-12-05T00:01:11.000000Z"
+        },
+        {
+          "id": 19625,
+          "station_epdk_id": "ŞRJ/24546",
+          "name": "Zeplin Parkverde",
+          "slug": "zeplin-parkverde",
+          "network_name": "ZEPLİN CAR rental",
+          "network_slug": "zeplin-car-rental",
+          "created_at": "2026-12-05T00:01:11.000000Z",
+          "updated_at": "2026-12-05T00:01:11.000000Z"
+        },
+        {
+          "id": 19624,
+          "station_epdk_id": "ŞRJ/24535",
+          "name": "Ona 233",
+          "slug": "ona-233",
+          "network_name": "MERCURY",
+          "network_slug": "mercury",
+          "created_at": "2026-12-05T00:01:05.000000Z",
+          "updated_at": "2026-12-05T00:01:05.000000Z"
+        },
+        {
+          "id": 19623,
+          "station_epdk_id": "ŞRJ/24534",
+          "name": "Ona 221",
+          "slug": "ona-221",
+          "network_name": "MERCURY",
+          "network_slug": "mercury",
+          "created_at": "2026-12-05T00:01:04.000000Z",
+          "updated_at": "2026-12-05T00:01:04.000000Z"
+        },
+        {
+          "id": 19622,
+          "station_epdk_id": "ŞRJ/24557",
+          "name": "Selfmi Otopark",
+          "slug": "selfmi-otopark",
+          "network_name": "VOLTRUN",
+          "network_slug": "voltrun",
+          "created_at": "2026-12-05T00:01:02.000000Z",
+          "updated_at": "2026-12-05T00:01:02.000000Z"
+        },
+        {
+          "id": 19614,
+          "station_epdk_id": "ŞRJ/24537",
+          "name": "An İnşaat Acar Petrol Kavak",
+          "slug": "an-insaat-acar-petrol-kavak",
+          "network_name": "zes",
+          "network_slug": "zes",
+          "created_at": "2026-12-05T00:00:55.000000Z",
+          "updated_at": "2026-12-05T00:00:55.000000Z"
+        },
+        {
+          "id": 19621,
+          "station_epdk_id": "ŞRJ/24544",
+          "name": "Özdilek Bursa AVM",
+          "slug": "ozdilek-bursa-avm",
+          "network_name": "zes",
+          "network_slug": "zes",
+          "created_at": "2026-12-05T00:00:55.000000Z",
+          "updated_at": "2026-12-05T00:00:55.000000Z"
+        },
+        {
+          "id": 19620,
+          "station_epdk_id": "ŞRJ/24543",
+          "name": "Orhan Acar Petrol",
+          "slug": "orhan-acar-petrol",
+          "network_name": "zes",
+          "network_slug": "zes",
+          "created_at": "2026-12-05T00:00:55.000000Z",
+          "updated_at": "2026-12-05T00:00:55.000000Z"
+        },
+        {
+          "id": 19619,
+          "station_epdk_id": "ŞRJ/24542",
+          "name": "Onyx Corner",
+          "slug": "onyx-corner",
+          "network_name": "zes",
+          "network_slug": "zes",
+          "created_at": "2026-12-05T00:00:55.000000Z",
+          "updated_at": "2026-12-05T00:00:55.000000Z"
+        },
+        {
+          "id": 19618,
+          "station_epdk_id": "ŞRJ/24541",
+          "name": "ODTÜ Teknokent Bilişim ve İnovasyon Merkezi",
+          "slug": "odtu-teknokent-bilisim-ve-inovasyon-merkezi",
+          "network_name": "zes",
+          "network_slug": "zes",
+          "created_at": "2026-12-05T00:00:55.000000Z",
+          "updated_at": "2026-12-05T00:00:55.000000Z"
+        },
+        {
+          "id": 19617,
+          "station_epdk_id": "ŞRJ/24540",
+          "name": "Forum Mersin AVM",
+          "slug": "forum-mersin-avm",
+          "network_name": "zes",
+          "network_slug": "zes",
+          "created_at": "2026-12-05T00:00:55.000000Z",
+          "updated_at": "2026-12-05T00:00:55.000000Z"
+        },
+        {
+          "id": 19616,
+          "station_epdk_id": "ŞRJ/24539",
+          "name": "Forum Kayseri AVM",
+          "slug": "forum-kayseri-avm",
+          "network_name": "zes",
+          "network_slug": "zes",
+          "created_at": "2026-12-05T00:00:55.000000Z",
+          "updated_at": "2026-12-05T00:00:55.000000Z"
+        },
+        {
+          "id": 19615,
+          "station_epdk_id": "ŞRJ/24538",
+          "name": "Ekinci Solaris",
+          "slug": "ekinci-solaris",
+          "network_name": "zes",
+          "network_slug": "zes",
+          "created_at": "2026-12-05T00:00:55.000000Z",
+          "updated_at": "2026-12-05T00:00:55.000000Z"
+        },
+        {
+          "id": 19613,
+          "station_epdk_id": "ŞRJ/24533",
+          "name": "Viaport Houses & Suites",
+          "slug": "viaport-houses-suites",
+          "network_name": "AKSA ŞARJ",
+          "network_slug": "aksa-sarj",
+          "created_at": "2026-12-05T00:00:38.000000Z",
+          "updated_at": "2026-12-05T00:00:38.000000Z"
+        },
+        {
+          "id": 19609,
+          "station_epdk_id": "ŞRJ/24545",
+          "name": "Birikim Petrol Akaryakıt İstasyonu",
+          "slug": "birikim-petrol-akaryakit-istasyonu",
+          "network_name": "Trugo",
+          "network_slug": "trugo",
+          "created_at": "2026-12-05T00:00:37.000000Z",
+          "updated_at": "2026-12-05T00:00:37.000000Z"
+        },
+        {
+          "id": 19612,
+          "station_epdk_id": "ŞRJ/24549",
+          "name": "Shell Kayseri OSB",
+          "slug": "shell-kayseri-osb",
+          "network_name": "Trugo",
+          "network_slug": "trugo",
+          "created_at": "2026-12-05T00:00:37.000000Z",
+          "updated_at": "2026-12-05T00:00:37.000000Z"
+        },
+        {
+          "id": 19611,
+          "station_epdk_id": "ŞRJ/24548",
+          "name": "Yoncalık Petrol Akaryakıt İstasyonu",
+          "slug": "yoncalik-petrol-akaryakit-istasyonu",
+          "network_name": "Trugo",
+          "network_slug": "trugo",
+          "created_at": "2026-12-05T00:00:37.000000Z",
+          "updated_at": "2026-12-05T00:00:37.000000Z"
+        },
+        {
+          "id": 19610,
+          "station_epdk_id": "ŞRJ/24547",
+          "name": "Stone AVM",
+          "slug": "stone-avm",
+          "network_name": "Trugo",
+          "network_slug": "trugo",
+          "created_at": "2026-12-05T00:00:37.000000Z",
+          "updated_at": "2026-12-05T00:00:37.000000Z"
+        },
+        {
+          "id": 19608,
+          "station_epdk_id": "ŞRJ/24536",
+          "name": "Muğla Kötekli DC",
+          "slug": "mugla-kotekli-dc",
+          "network_name": "AOSTECHNOLOGY",
+          "network_slug": "aostechnology",
+          "created_at": "2026-12-05T00:00:19.000000Z",
+          "updated_at": "2026-12-05T00:00:19.000000Z"
+        },
+        {
+          "id": 19606,
+          "station_epdk_id": "ŞRJ/24555",
+          "name": "Yıldırım Beyazıt Cırlavuk Sokak",
+          "slug": "yildirim-beyazit-cirlavuk-sokak",
+          "network_name": "K-ŞARJ",
+          "network_slug": "k-sarj",
+          "created_at": "2026-12-05T00:00:07.000000Z",
+          "updated_at": "2026-12-05T00:00:07.000000Z"
+        },
+        {
+          "id": 19607,
+          "station_epdk_id": "ŞRJ/24556",
+          "name": "Esenyurt Emek Sokak",
+          "slug": "esenyurt-emek-sokak",
+          "network_name": "K-ŞARJ",
+          "network_slug": "k-sarj",
+          "created_at": "2026-12-05T00:00:07.000000Z",
+          "updated_at": "2026-12-05T00:00:07.000000Z"
+        },
+        {
+          "id": 19605,
+          "station_epdk_id": "ŞRJ/24553",
+          "name": "Beyazşehir 820. Sk",
+          "slug": "beyazsehir-820-sk",
+          "network_name": "K-ŞARJ",
+          "network_slug": "k-sarj",
+          "created_at": "2026-12-05T00:00:07.000000Z",
+          "updated_at": "2026-12-05T00:00:07.000000Z"
+        }
+      ],
+      "removed_stations": [
+        {
+          "id": 5310,
+          "station_epdk_id": "ŞRJ/397",
+          "name": "Espark AVM, Eskişehir",
+          "slug": "espark-avm-eskisehir",
+          "updated_at": "2026-12-11T00:30:00.000000Z",
+          "created_at": "2025-09-14T22:14:24.000000Z"
+        },
+        {
+          "id": 15257,
+          "station_epdk_id": "ŞRJ/19513",
+          "name": "Manulaş Şarj İstasyonu",
+          "slug": "manulas-sarj-istasyonu",
+          "updated_at": "2026-12-10T00:30:00.000000Z",
+          "created_at": "2025-12-17T18:35:48.000000Z"
+        },
+        {
+          "id": 14756,
+          "station_epdk_id": "ŞRJ/18989",
+          "name": "Gemlik Kampüs(Lojistik)",
+          "slug": "gemlik-kampuslojistik",
+          "updated_at": "2026-12-09T00:30:01.000000Z",
+          "created_at": "2025-11-14T21:34:46.000000Z"
+        },
+        {
+          "id": 2000,
+          "station_epdk_id": "ŞRJ/13839",
+          "name": "Dur Yolcu Sarıkavak Dinlenme Tesisleri",
+          "slug": "dur-yolcu-sarikavak-dinlenme-tesisleri",
+          "updated_at": "2026-12-09T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:09.000000Z"
+        },
+        {
+          "id": 5447,
+          "station_epdk_id": "ŞRJ/5753",
+          "name": "Eskişehir Öğretmenevi",
+          "slug": "eskisehir-ogretmenevi",
+          "updated_at": "2026-12-09T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:24.000000Z"
+        },
+        {
+          "id": 8573,
+          "station_epdk_id": "ŞRJ/17161",
+          "name": "Aspower Genel Merkez",
+          "slug": "aspower-genel-merkez",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:39.000000Z"
+        },
+        {
+          "id": 10311,
+          "station_epdk_id": "ŞRJ/6327",
+          "name": "Feel&Live Otel",
+          "slug": "feellive-otel",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:45.000000Z"
+        },
+        {
+          "id": 515,
+          "station_epdk_id": "ŞRJ/16215",
+          "name": "Bursapet Akaryakıt",
+          "slug": "bursapet-akaryakit",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:03.000000Z"
+        },
+        {
+          "id": 2198,
+          "station_epdk_id": "ŞRJ/1746",
+          "name": "Aymira Hotel & SPA",
+          "slug": "aymira-hotel-spa",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:10.000000Z"
+        },
+        {
+          "id": 6512,
+          "station_epdk_id": "ŞRJ/2596",
+          "name": "Özel Antalya Koleji Lara Kampüs",
+          "slug": "ozel-antalya-koleji-lara-kampus",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:29.000000Z"
+        },
+        {
+          "id": 554,
+          "station_epdk_id": "ŞRJ/9110",
+          "name": "Lider Grup",
+          "slug": "lider-grup",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:03.000000Z"
+        },
+        {
+          "id": 18996,
+          "station_epdk_id": "ŞRJ/23850",
+          "name": "Sultan Abdülhamit Han-2",
+          "slug": "sultan-abdulhamit-han-2",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2026-10-06T00:00:28.000000Z"
+        },
+        {
+          "id": 5119,
+          "station_epdk_id": "ŞRJ/1310",
+          "name": "Oruçoğlu Otel",
+          "slug": "orucoglu-otel",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:23.000000Z"
+        },
+        {
+          "id": 5143,
+          "station_epdk_id": "ŞRJ/303",
+          "name": "Eynal Kaplıcaları",
+          "slug": "eynal-kaplicalari",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:23.000000Z"
+        },
+        {
+          "id": 5194,
+          "station_epdk_id": "ŞRJ/1264",
+          "name": "Okumuşlar Petrol",
+          "slug": "okumuslar-petrol",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:23.000000Z"
+        },
+        {
+          "id": 5366,
+          "station_epdk_id": "ŞRJ/1336",
+          "name": "Hot Rod Garage",
+          "slug": "hot-rod-garage",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:24.000000Z"
+        },
+        {
+          "id": 5455,
+          "station_epdk_id": "ŞRJ/281",
+          "name": "Çifteler Belediyesi",
+          "slug": "cifteler-belediyesi",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:24.000000Z"
+        },
+        {
+          "id": 5483,
+          "station_epdk_id": "ŞRJ/327",
+          "name": "Sakarya Başı Piknik Alanı",
+          "slug": "sakarya-basi-piknik-alani",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:24.000000Z"
+        },
+        {
+          "id": 6457,
+          "station_epdk_id": "ŞRJ/679",
+          "name": "Mc Arancia Resort",
+          "slug": "mc-arancia-resort",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:29.000000Z"
+        },
+        {
+          "id": 7218,
+          "station_epdk_id": "ŞRJ/1695",
+          "name": "Akgül Petrol 2",
+          "slug": "akgul-petrol-2",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:33.000000Z"
+        },
+        {
+          "id": 7692,
+          "station_epdk_id": "ŞRJ/2696",
+          "name": "Ommer Hotel",
+          "slug": "ommer-hotel",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:35.000000Z"
+        },
+        {
+          "id": 8357,
+          "station_epdk_id": "ŞRJ/17164",
+          "name": "Charge Mahal",
+          "slug": "charge-mahal",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:38.000000Z"
+        },
+        {
+          "id": 8433,
+          "station_epdk_id": "ŞRJ/7264",
+          "name": "Can Otomotiv Bosch Araç Servisi İstanbul",
+          "slug": "can-otomotiv-bosch-arac-servisi-istanbul",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:38.000000Z"
+        },
+        {
+          "id": 8439,
+          "station_epdk_id": "ŞRJ/975",
+          "name": "Eclipse Maslak Konut",
+          "slug": "eclipse-maslak-konut",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:38.000000Z"
+        },
+        {
+          "id": 8989,
+          "station_epdk_id": "ŞRJ/1440",
+          "name": "Eclipse B Blok",
+          "slug": "eclipse-b-blok",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:41.000000Z"
+        },
+        {
+          "id": 9627,
+          "station_epdk_id": "ŞRJ/2635",
+          "name": "Avrupa Konutları Ataköy",
+          "slug": "avrupa-konutlari-atakoy",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:43.000000Z"
+        },
+        {
+          "id": 10035,
+          "station_epdk_id": "ŞRJ/10337",
+          "name": "Nar Uzman Oto Servis",
+          "slug": "nar-uzman-oto-servis",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:45.000000Z"
+        },
+        {
+          "id": 10649,
+          "station_epdk_id": "ŞRJ/10557",
+          "name": "Bek Garage",
+          "slug": "bek-garage",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:47.000000Z"
+        },
+        {
+          "id": 11074,
+          "station_epdk_id": "ŞRJ/2674",
+          "name": "Cassiel Hotel",
+          "slug": "cassiel-hotel",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:49.000000Z"
+        },
+        {
+          "id": 12358,
+          "station_epdk_id": "ŞRJ/826",
+          "name": "Newpark Otel Ankara",
+          "slug": "newpark-otel-ankara",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:54.000000Z"
+        },
+        {
+          "id": 12671,
+          "station_epdk_id": "ŞRJ/1153",
+          "name": "DMR Akaryakıt Konya",
+          "slug": "dmr-akaryakit-konya",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:55.000000Z"
+        },
+        {
+          "id": 12668,
+          "station_epdk_id": "ŞRJ/1157",
+          "name": "Kampüs Dinlenme Tesisleri",
+          "slug": "kampus-dinlenme-tesisleri",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:55.000000Z"
+        },
+        {
+          "id": 12707,
+          "station_epdk_id": "ŞRJ/8793",
+          "name": "Dağ Akaryakıt Aksaray",
+          "slug": "dag-akaryakit-aksaray",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:55.000000Z"
+        },
+        {
+          "id": 1392,
+          "station_epdk_id": "ŞRJ/1066",
+          "name": "Grand Asya Hotel Balıkesir",
+          "slug": "grand-asya-hotel-balikesir",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:06.000000Z"
+        },
+        {
+          "id": 78,
+          "station_epdk_id": "ŞRJ/2262",
+          "name": "Aytemiz Özaydın Petrol Kars",
+          "slug": "aytemiz-ozaydin-petrol-kars",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:00.000000Z"
+        },
+        {
+          "id": 871,
+          "station_epdk_id": "ŞRJ/6775",
+          "name": "Elit Asya Hotel Balıkesir",
+          "slug": "elit-asya-hotel-balikesir",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:04.000000Z"
+        },
+        {
+          "id": 6435,
+          "station_epdk_id": "ŞRJ/4173",
+          "name": "Özel Antalya Koleji Konyaaltı Kampüsü",
+          "slug": "ozel-antalya-koleji-konyaalti-kampusu",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:29.000000Z"
+        },
+        {
+          "id": 4945,
+          "station_epdk_id": "ŞRJ/850",
+          "name": "Ramada Hotel Giresun",
+          "slug": "ramada-hotel-giresun",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:22.000000Z"
+        },
+        {
+          "id": 8355,
+          "station_epdk_id": "ŞRJ/16063",
+          "name": "As Power Otoparkı",
+          "slug": "as-power-otoparki",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:38.000000Z"
+        },
+        {
+          "id": 8472,
+          "station_epdk_id": "ŞRJ/17030",
+          "name": "Lavinya Marmara Otopark",
+          "slug": "lavinya-marmara-otopark",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:38.000000Z"
+        },
+        {
+          "id": 1864,
+          "station_epdk_id": "ŞRJ/593",
+          "name": "Köfteci Tamer Öztürk Aydın",
+          "slug": "kofteci-tamer-ozturk-aydin",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:08.000000Z"
+        },
+        {
+          "id": 3952,
+          "station_epdk_id": "ŞRJ/8814",
+          "name": "Monarch Oto",
+          "slug": "monarch-oto",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:18.000000Z"
+        },
+        {
+          "id": 4470,
+          "station_epdk_id": "ŞRJ/1210",
+          "name": "Şirin Park Otel Adana",
+          "slug": "sirin-park-otel-adana",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:20.000000Z"
+        },
+        {
+          "id": 5680,
+          "station_epdk_id": "ŞRJ/2733",
+          "name": "Geylan Akaryakıt Tuşba",
+          "slug": "geylan-akaryakit-tusba",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2025-09-14T22:14:25.000000Z"
+        },
+        {
+          "id": 18995,
+          "station_epdk_id": "ŞRJ/23849",
+          "name": "Sultanbeyli Devlet Hastanesi-2",
+          "slug": "sultanbeyli-devlet-hastanesi-2",
+          "updated_at": "2026-12-08T00:30:01.000000Z",
+          "created_at": "2026-10-06T00:00:28.000000Z"
+        },
+        {
+          "id": 13221,
+          "station_epdk_id": "ŞRJ/17610",
+          "name": "Mavi İda Hotel",
+          "slug": "mavi-ida-hotel",
+          "updated_at": "2026-12-05T00:30:00.000000Z",
+          "created_at": "2025-09-27T21:01:27.000000Z"
+        },
+        {
+          "id": 12672,
+          "station_epdk_id": "ŞRJ/1151",
+          "name": "Dem AŞ Akaryakıt Konya",
+          "slug": "dem-as-akaryakit-konya",
+          "updated_at": "2026-12-05T00:30:00.000000Z",
+          "created_at": "2025-09-14T22:14:55.000000Z"
+        }
+      ]
+    },
+    "meta": {
+      "days": 7,
+      "added_count": 80,
+      "removed_count": 47
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "recorded": true,
+  "request": {
+    "method": "GET",
+    "path": "/no-such-endpoint",
+    "query": {},
+    "auth": true
+  },
+  "status": 404,
+  "headers": {
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "976",
+    "content-type": "application/json"
+  },
+  "body": {
+    "message": "API endpoint not found",
+    "status": 404
+  }
+}
