@@ -8,7 +8,7 @@ from typing import Any
 
 from .models import RateLimit
 
-REGISTER_URL = "https://dash.yonga.io/register?utm_source=github&utm_medium=oss&utm_campaign=yonga-py"
+REGISTER_URL = "https://dash.yonga.io/register?utm_source=github&utm_medium=oss&utm_campaign=yonga-io-py"
 DOCS_URL = "https://yonga.io/docs/"
 PRICING_URL = "https://yonga.io/platform/fiyatlandirma/"
 

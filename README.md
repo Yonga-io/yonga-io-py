@@ -18,7 +18,7 @@ The package installs as `yonga-py` and imports as `yonga`.
 
 ## 2. Get a token
 
-1. Create a free account at [dash.yonga.io/register](https://dash.yonga.io/register?utm_source=github&utm_medium=oss&utm_campaign=yonga-py) and confirm your email.
+1. Create a free account at [dash.yonga.io/register](https://dash.yonga.io/register?utm_source=github&utm_medium=oss&utm_campaign=yonga-io-py) and confirm your email.
 2. Sign in at [dash.yonga.io](https://dash.yonga.io). On the home page, under **API tokens**, create a token.
 3. `export YONGA_API_TOKEN="your-token"`
 
@@ -201,9 +201,9 @@ Quota and rate limits are per account and shared by every token, the REST API an
 
 ## 10. Using an AI assistant instead
 
-To ask questions in Claude, Cursor or VS Code rather than write code, connect the Yonga MCP server: [yonga-mcp-quickstart](https://github.com/kozmozio/yonga-mcp-quickstart).
+To ask questions in Claude, Cursor or VS Code rather than write code, connect the Yonga MCP server: [yonga-io-mcp-quickstart](https://github.com/kozmozio/yonga-io-mcp-quickstart).
 
-The JavaScript/TypeScript client with the same methods: [yonga-js](https://github.com/kozmozio/yonga-js).
+The JavaScript/TypeScript client with the same methods: [yonga-io-js](https://github.com/kozmozio/yonga-io-js).
 
 ## 11. License and contributing
 
@@ -216,6 +216,6 @@ uv run ruff check .
 uv run pyright
 ```
 
-`fixtures/` is a copy of the recorded API responses in yonga-js. Update it with `./scripts/sync-fixtures.sh`. The parity checklist lives in [yonga-js/PARITY.md](https://github.com/kozmozio/yonga-js/blob/master/PARITY.md).
+`fixtures/` is a copy of the recorded API responses in yonga-js. Update it with `./scripts/sync-fixtures.sh`. The parity checklist lives in [yonga-io-js/PARITY.md](https://github.com/kozmozio/yonga-io-js/blob/master/PARITY.md).
 
 Supported API version: 1.1.x (`yonga.status()` reports it).
